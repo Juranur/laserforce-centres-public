@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-11-30T08:34:30.520Z",
+  "lastUpdated": "2026-12-01T02:31:02.491Z",
   "totalCentres": 446,
   "activeCentres": 355,
   "retiredCentres": 91,
   "centresWithData": 444,
-  "lastCheckedIndex": 354,
+  "lastCheckedIndex": 278,
   "centres": [
     {
       "id": "159",
@@ -90,8 +90,8 @@
       "id": "138",
       "regionSite": "1-56",
       "name": "Airtime 360, Launceston, TAS, AU",
-      "gamesTotal": 390,
-      "lastActivity": "2026-11-27",
+      "gamesTotal": 393,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -130,8 +130,8 @@
       "id": "180",
       "regionSite": "21-36",
       "name": "Alpha Laser Tag, Karlsruhe, DE",
-      "gamesTotal": 13536,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 13539,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -186,16 +186,16 @@
       "id": "238",
       "regionSite": "21-75",
       "name": "ATOXI Sport GmbH, Rostock, DE",
-      "gamesTotal": 4972,
-      "lastActivity": "2026-11-28",
+      "gamesTotal": 4983,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
       "id": "372",
       "regionSite": "20-9",
       "name": "Aurora Lasergames, Kladno, CZ",
-      "gamesTotal": 100007,
-      "lastActivity": "2026-11-27",
+      "gamesTotal": 100133,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -250,8 +250,8 @@
       "id": "482",
       "regionSite": "4-219",
       "name": "Bird Bowl Bowling Center, Miami, FL, United States",
-      "gamesTotal": 98,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 99,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -474,8 +474,8 @@
       "id": "508",
       "regionSite": "21-143",
       "name": "EasyJump Trampolinpark Schwerin, Germany",
-      "gamesTotal": 379,
-      "lastActivity": "2026-11-28",
+      "gamesTotal": 391,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -498,8 +498,8 @@
       "id": "440",
       "regionSite": "20-14",
       "name": "Esco Lasergame, Vokovice, Prague, Czech Republic",
-      "gamesTotal": 10179,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 10229,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -546,8 +546,8 @@
       "id": "358",
       "regionSite": "20-8",
       "name": "Fantasy Lasergame, Karlovy Vary, CZ",
-      "gamesTotal": 50309,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 50358,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -650,8 +650,8 @@
       "id": "470",
       "regionSite": "21-130",
       "name": "Fun Area Allgäu, Scheidegg, Germany",
-      "gamesTotal": 1803,
-      "lastActivity": "2026-11-30",
+      "gamesTotal": 1808,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -706,8 +706,8 @@
       "id": "192",
       "regionSite": "21-41",
       "name": "Fun Sport Area GmbH, Troisdorf, DE",
-      "gamesTotal": 37232,
-      "lastActivity": "2026-11-30",
+      "gamesTotal": 37275,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -874,8 +874,8 @@
       "id": "475",
       "regionSite": "21-134",
       "name": "Gamexplore, Goslar, Germany",
-      "gamesTotal": 769,
-      "lastActivity": "2026-11-27",
+      "gamesTotal": 771,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -898,8 +898,8 @@
       "id": "507",
       "regionSite": "20-20",
       "name": "Gladiators Laser Game, Brandýs nad Labem-Stará Boleslav, Czech Republic",
-      "gamesTotal": 41,
-      "lastActivity": "2026-11-30",
+      "gamesTotal": 47,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1282,8 +1282,8 @@
       "id": "2",
       "regionSite": "1-1",
       "name": "Laserforce Brisbane, QLD, AU",
-      "gamesTotal": 208763,
-      "lastActivity": "2026-11-28",
+      "gamesTotal": 208823,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1554,16 +1554,16 @@
       "id": "178",
       "regionSite": "21-34",
       "name": "Lasertag Fun Center, Hannover, DE",
-      "gamesTotal": 18853,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 18877,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
       "id": "493",
       "regionSite": "21-141",
       "name": "Lasertag Geiseltal, Braunsbedra, Germany",
-      "gamesTotal": 1805,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 1807,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1650,8 +1650,8 @@
       "id": "243",
       "regionSite": "21-76",
       "name": "Laserzone Essen Ost GmbH",
-      "gamesTotal": 87256,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 87268,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1690,8 +1690,8 @@
       "id": "246",
       "regionSite": "21-79",
       "name": "Laserzone Garching, Garching, DE",
-      "gamesTotal": 48496,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 48556,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1706,8 +1706,8 @@
       "id": "212",
       "regionSite": "21-54",
       "name": "Laserzone Kiel, Kiel, DE",
-      "gamesTotal": 86248,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 86252,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1754,8 +1754,8 @@
       "id": "164",
       "regionSite": "21-25",
       "name": "Laserzone, Wuerselen, DE",
-      "gamesTotal": 48154,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 48226,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1810,8 +1810,8 @@
       "id": "515",
       "regionSite": "38-2",
       "name": "LOG Lot Of Games Centro Commerciale Rescaldina, Italy",
-      "gamesTotal": 148,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 156,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1842,8 +1842,8 @@
       "id": "70",
       "regionSite": "4-19",
       "name": "Loveland Laser Tag Fun Center",
-      "gamesTotal": 96877,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 96887,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1930,8 +1930,8 @@
       "id": "292",
       "regionSite": "20-3",
       "name": "Mercuria Branik 1, Prague, CZ",
-      "gamesTotal": 43691,
-      "lastActivity": "2026-11-24",
+      "gamesTotal": 43746,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1946,8 +1946,8 @@
       "id": "457",
       "regionSite": "20-16",
       "name": "Mercuria Laser Game Luziny, Prague, CZ",
-      "gamesTotal": 8158,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 8223,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -1978,16 +1978,16 @@
       "id": "469",
       "regionSite": "20-17",
       "name": "Mercuria Pankrac, Prague, CZ",
-      "gamesTotal": 5345,
-      "lastActivity": "2026-11-27",
+      "gamesTotal": 5379,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
       "id": "426",
       "regionSite": "21-123",
       "name": "Mining Adventure World, Hamm, Germany",
-      "gamesTotal": 4367,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 4379,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -2034,8 +2034,8 @@
       "id": "176",
       "regionSite": "21-32",
       "name": "Multi Laser Tag, Neu-Ulm, DE",
-      "gamesTotal": 9046,
-      "lastActivity": "2026-11-23",
+      "gamesTotal": 9057,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
@@ -2130,8 +2130,8 @@
       "id": "361",
       "regionSite": "21-111",
       "name": "Paraplex Games GmbH, Zell Am Main, DE",
-      "gamesTotal": 28780,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 28815,
+      "lastActivity": "2026-12-01",
       "status": "active"
     },
     {
