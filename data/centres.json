@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-06T21:06:09.164Z",
+  "lastUpdated": "2026-12-07T08:28:13.883Z",
   "totalCentres": 447,
   "activeCentres": 356,
   "retiredCentres": 91,
   "centresWithData": 445,
-  "lastCheckedIndex": 5,
+  "lastCheckedIndex": 283,
   "centres": [
     {
       "id": "159",
@@ -130,8 +130,8 @@
       "id": "180",
       "regionSite": "21-36",
       "name": "Alpha Laser Tag, Karlsruhe, DE",
-      "gamesTotal": 13543,
-      "lastActivity": "2026-12-05",
+      "gamesTotal": 13545,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -394,8 +394,8 @@
       "id": "186",
       "regionSite": "21-37",
       "name": "Call of Fun, Friedrichshafen, Germany",
-      "gamesTotal": 58103,
-      "lastActivity": "2026-12-04",
+      "gamesTotal": 58217,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -474,8 +474,8 @@
       "id": "508",
       "regionSite": "21-143",
       "name": "EasyJump Trampolinpark Schwerin, Germany",
-      "gamesTotal": 397,
-      "lastActivity": "2026-12-05",
+      "gamesTotal": 400,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -498,8 +498,8 @@
       "id": "440",
       "regionSite": "20-14",
       "name": "Esco Lasergame, Vokovice, Prague, Czech Republic",
-      "gamesTotal": 10231,
-      "lastActivity": "2026-12-04",
+      "gamesTotal": 10232,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -546,8 +546,8 @@
       "id": "358",
       "regionSite": "20-8",
       "name": "Fantasy Lasergame, Karlovy Vary, CZ",
-      "gamesTotal": 50564,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 50590,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -578,8 +578,8 @@
       "id": "209",
       "regionSite": "21-51",
       "name": "First Lasertag, Kornwestheim, DE",
-      "gamesTotal": 26723,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 26763,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -618,8 +618,8 @@
       "id": "452",
       "regionSite": "21-129",
       "name": "Freizeitarena Brilon, Germany",
-      "gamesTotal": 625,
-      "lastActivity": "2026-11-14",
+      "gamesTotal": 627,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -650,8 +650,8 @@
       "id": "470",
       "regionSite": "21-130",
       "name": "Fun Area Allgäu, Scheidegg, Germany",
-      "gamesTotal": 1808,
-      "lastActivity": "2026-12-01",
+      "gamesTotal": 1809,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -930,8 +930,8 @@
       "id": "87",
       "regionSite": "4-43",
       "name": "Invasion Laser Tag, San Marcos, CA, US",
-      "gamesTotal": 70562,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 70672,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -1330,8 +1330,8 @@
       "id": "416",
       "regionSite": "7-19",
       "name": "Laserforce Preston, Preston, UK",
-      "gamesTotal": 137,
-      "lastActivity": "2026-11-06",
+      "gamesTotal": 146,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -1618,8 +1618,8 @@
       "id": "191",
       "regionSite": "21-40",
       "name": "Laserzone Augsburg, Augsburg, DE",
-      "gamesTotal": 20682,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 20683,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -1762,8 +1762,8 @@
       "id": "485",
       "regionSite": "4-202",
       "name": "Launch Entertainment Herndon, Virginia, United States",
-      "gamesTotal": 337,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 340,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -1802,8 +1802,8 @@
       "id": "174",
       "regionSite": "21-30",
       "name": "Legendary Lasertag, Giessen, DE",
-      "gamesTotal": 32956,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 32987,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -2018,8 +2018,8 @@
       "id": "505",
       "regionSite": "4-235",
       "name": "Monster Mini Golf Mount Lake Terrace, WA, United States",
-      "gamesTotal": 22,
-      "lastActivity": "2026-12-05",
+      "gamesTotal": 24,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
@@ -2138,8 +2138,8 @@
       "id": "306",
       "regionSite": "32-2",
       "name": "Park & Garden Co. Ltd, Bangkok, Thailand",
-      "gamesTotal": 10567,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 10579,
+      "lastActivity": "2026-12-07",
       "status": "active"
     },
     {
