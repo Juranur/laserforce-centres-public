@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-07T08:28:13.883Z",
+  "lastUpdated": "2026-12-08T02:35:04.631Z",
   "totalCentres": 447,
   "activeCentres": 356,
   "retiredCentres": 91,
   "centresWithData": 445,
-  "lastCheckedIndex": 283,
+  "lastCheckedIndex": 204,
   "centres": [
     {
       "id": "159",
@@ -66,8 +66,8 @@
       "id": "355",
       "regionSite": "21-110",
       "name": "Adventure World, Oberhausen, DE",
-      "gamesTotal": 4032,
-      "lastActivity": "2026-11-11",
+      "gamesTotal": 4035,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -498,8 +498,8 @@
       "id": "440",
       "regionSite": "20-14",
       "name": "Esco Lasergame, Vokovice, Prague, Czech Republic",
-      "gamesTotal": 10232,
-      "lastActivity": "2026-12-07",
+      "gamesTotal": 10282,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -546,8 +546,8 @@
       "id": "358",
       "regionSite": "20-8",
       "name": "Fantasy Lasergame, Karlovy Vary, CZ",
-      "gamesTotal": 50590,
-      "lastActivity": "2026-12-07",
+      "gamesTotal": 50616,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -682,8 +682,8 @@
       "id": "348",
       "regionSite": "21-104",
       "name": "Fun Laser Tag GmbH, Solingen, DE",
-      "gamesTotal": 9027,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 9029,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -1346,8 +1346,8 @@
       "id": "23",
       "regionSite": "1-26",
       "name": "LaserforcePK, Port Kennedy, WA, AU",
-      "gamesTotal": 93834,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 93927,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -1386,8 +1386,8 @@
       "id": "352",
       "regionSite": "21-109",
       "name": "Laserland Bautzen, Bautzen, DE",
-      "gamesTotal": 35499,
-      "lastActivity": "2026-11-27",
+      "gamesTotal": 35823,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -1402,8 +1402,8 @@
       "id": "446",
       "regionSite": "21-125",
       "name": "Laserland Cottbus, DE",
-      "gamesTotal": 9342,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 9353,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -1434,8 +1434,8 @@
       "id": "298",
       "regionSite": "21-88",
       "name": "Laserplex LaserTag Arena, Wuppertal, DE",
-      "gamesTotal": 10176,
-      "lastActivity": "2026-12-04",
+      "gamesTotal": 10177,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -1554,8 +1554,8 @@
       "id": "178",
       "regionSite": "21-34",
       "name": "Lasertag Fun Center, Hannover, DE",
-      "gamesTotal": 18877,
-      "lastActivity": "2026-12-01",
+      "gamesTotal": 18988,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -1594,8 +1594,8 @@
       "id": "279",
       "regionSite": "21-63",
       "name": "Lasertag Neufahrn Munchen Nord, Neufahrn bei Freising, DE",
-      "gamesTotal": 64546,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 64714,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -1626,8 +1626,8 @@
       "id": "219",
       "regionSite": "21-60",
       "name": "Laserzone Bielefeld, Bielefeld, DE",
-      "gamesTotal": 62819,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 62880,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -2290,8 +2290,8 @@
       "id": "153",
       "regionSite": "1-58",
       "name": "Revolution Laser Arena, Wollongong, NSW, AU",
-      "gamesTotal": 41696,
-      "lastActivity": "2026-12-04",
+      "gamesTotal": 41789,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -2314,16 +2314,16 @@
       "id": "393",
       "regionSite": "20-13",
       "name": "Ricany Lasergame 2, Ricany, CZ",
-      "gamesTotal": 31007,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 31015,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
       "id": "349",
       "regionSite": "20-7",
       "name": "Ricany Lasergame, Ricany, CZ",
-      "gamesTotal": 131401,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 131417,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -2482,8 +2482,8 @@
       "id": "335",
       "regionSite": "20-6",
       "name": "STAR DOMS, Domazlice, CZ",
-      "gamesTotal": 54065,
-      "lastActivity": "2026-12-05",
+      "gamesTotal": 54283,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -2570,8 +2570,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 4884,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 4885,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -2610,8 +2610,8 @@
       "id": "406",
       "regionSite": "4-110",
       "name": "The City Forum, Clarksville, TN, USA",
-      "gamesTotal": 1592,
-      "lastActivity": "2026-12-03",
+      "gamesTotal": 1594,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -2634,8 +2634,8 @@
       "id": "74",
       "regionSite": "4-23",
       "name": "The Fun Warehouse, Syracuse",
-      "gamesTotal": 85648,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 85710,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -2794,8 +2794,8 @@
       "id": "445",
       "regionSite": "4-192",
       "name": "Wunderland Salem, Salem OR, United States",
-      "gamesTotal": 886,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 887,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
@@ -2810,8 +2810,8 @@
       "id": "156",
       "regionSite": "4-72",
       "name": "Wunderland, Gresham, OR, USA",
-      "gamesTotal": 9673,
-      "lastActivity": "2026-11-15",
+      "gamesTotal": 9675,
+      "lastActivity": "2026-12-08",
       "status": "active"
     },
     {
