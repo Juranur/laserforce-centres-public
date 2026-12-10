@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-09T11:44:00.994Z",
+  "lastUpdated": "2026-12-10T03:36:48.556Z",
   "totalCentres": 447,
   "activeCentres": 356,
   "retiredCentres": 91,
   "centresWithData": 445,
-  "lastCheckedIndex": 42,
+  "lastCheckedIndex": 323,
   "centres": [
     {
       "id": "159",
@@ -354,8 +354,8 @@
       "id": "258",
       "regionSite": "19-2",
       "name": "Bowlingcenter Aarau, Aarau, Switzerland",
-      "gamesTotal": 2770,
-      "lastActivity": "2026-11-25",
+      "gamesTotal": 2773,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -394,8 +394,8 @@
       "id": "186",
       "regionSite": "21-37",
       "name": "Call of Fun, Friedrichshafen, Germany",
-      "gamesTotal": 58217,
-      "lastActivity": "2026-12-07",
+      "gamesTotal": 58259,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -546,8 +546,8 @@
       "id": "358",
       "regionSite": "20-8",
       "name": "Fantasy Lasergame, Karlovy Vary, CZ",
-      "gamesTotal": 50619,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 50650,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -578,8 +578,8 @@
       "id": "209",
       "regionSite": "21-51",
       "name": "First Lasertag, Kornwestheim, DE",
-      "gamesTotal": 26763,
-      "lastActivity": "2026-12-07",
+      "gamesTotal": 26765,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -650,8 +650,8 @@
       "id": "470",
       "regionSite": "21-130",
       "name": "Fun Area Allgäu, Scheidegg, Germany",
-      "gamesTotal": 1809,
-      "lastActivity": "2026-12-07",
+      "gamesTotal": 1816,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -674,16 +674,16 @@
       "id": "494",
       "regionSite": "21-144",
       "name": "Fun Fabrik Dortmund, Germany",
-      "gamesTotal": 445,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 446,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
       "id": "348",
       "regionSite": "21-104",
       "name": "Fun Laser Tag GmbH, Solingen, DE",
-      "gamesTotal": 9029,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 9037,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -698,8 +698,8 @@
       "id": "383",
       "regionSite": "1-87",
       "name": "Fun Planet, Kialla, VIC, AU",
-      "gamesTotal": 300,
-      "lastActivity": "2026-12-05",
+      "gamesTotal": 302,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -746,8 +746,8 @@
       "id": "407",
       "regionSite": "21-117",
       "name": "Funnygolf Ettlingen, Ettlingen, DE",
-      "gamesTotal": 10650,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 10658,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -890,8 +890,8 @@
       "id": "465",
       "regionSite": "21-128",
       "name": "Giga Live, Brandenburg an der Havel, Germany",
-      "gamesTotal": 2541,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 2545,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -906,8 +906,8 @@
       "id": "468",
       "regionSite": "4-206",
       "name": "Grand Station Entertainment, College Station, TX, United States",
-      "gamesTotal": 1347,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 1349,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -1346,8 +1346,8 @@
       "id": "23",
       "regionSite": "1-26",
       "name": "LaserforcePK, Port Kennedy, WA, AU",
-      "gamesTotal": 93927,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 93979,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -1394,8 +1394,8 @@
       "id": "478",
       "regionSite": "21-138",
       "name": "Laserland Chemnitz, Germany",
-      "gamesTotal": 1548,
-      "lastActivity": "2026-12-09",
+      "gamesTotal": 1553,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -1562,8 +1562,8 @@
       "id": "493",
       "regionSite": "21-141",
       "name": "Lasertag Geiseltal, Braunsbedra, Germany",
-      "gamesTotal": 1823,
-      "lastActivity": "2026-12-09",
+      "gamesTotal": 1824,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -1706,16 +1706,16 @@
       "id": "212",
       "regionSite": "21-54",
       "name": "Laserzone Kiel, Kiel, DE",
-      "gamesTotal": 86343,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 86431,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
       "id": "436",
       "regionSite": "21-126",
       "name": "Laserzone Köln, Köln-Ossendorf, Germany",
-      "gamesTotal": 9830,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 9849,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -1730,8 +1730,8 @@
       "id": "337",
       "regionSite": "21-101",
       "name": "Laserzone Monchengladbach, Monchengladbach, DE",
-      "gamesTotal": 40595,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 40599,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -1802,8 +1802,8 @@
       "id": "174",
       "regionSite": "21-30",
       "name": "Legendary Lasertag, Giessen, DE",
-      "gamesTotal": 32987,
-      "lastActivity": "2026-12-07",
+      "gamesTotal": 33028,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -2202,8 +2202,8 @@
       "id": "504",
       "regionSite": "5-6",
       "name": "Playtopia Pakuwon Mall, Jawa Timur, Indonesia",
-      "gamesTotal": 56,
-      "lastActivity": "2026-12-03",
+      "gamesTotal": 57,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -2250,8 +2250,8 @@
       "id": "491",
       "regionSite": "4-220",
       "name": "PrimeTime Family Entertainment Center, Abilene, TX, United States",
-      "gamesTotal": 269,
-      "lastActivity": "2026-11-25",
+      "gamesTotal": 270,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
@@ -2314,16 +2314,16 @@
       "id": "393",
       "regionSite": "20-13",
       "name": "Ricany Lasergame 2, Ricany, CZ",
-      "gamesTotal": 31089,
-      "lastActivity": "2026-12-09",
+      "gamesTotal": 31129,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
       "id": "349",
       "regionSite": "20-7",
       "name": "Ricany Lasergame, Ricany, CZ",
-      "gamesTotal": 131502,
-      "lastActivity": "2026-12-09",
+      "gamesTotal": 131518,
+      "lastActivity": "2026-12-10",
       "status": "active"
     },
     {
