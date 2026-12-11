@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-10T23:09:24.106Z",
+  "lastUpdated": "2026-12-11T15:31:20.974Z",
   "totalCentres": 447,
   "activeCentres": 356,
   "retiredCentres": 91,
   "centresWithData": 445,
-  "lastCheckedIndex": 255,
+  "lastCheckedIndex": 174,
   "centres": [
     {
       "id": "159",
@@ -906,8 +906,8 @@
       "id": "468",
       "regionSite": "4-206",
       "name": "Grand Station Entertainment, College Station, TX, United States",
-      "gamesTotal": 1349,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 1350,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -1202,8 +1202,8 @@
       "id": "329",
       "regionSite": "21-97",
       "name": "Laser Tag Verden, Verden, DE",
-      "gamesTotal": 9624,
-      "lastActivity": "2026-12-05",
+      "gamesTotal": 9625,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -1346,8 +1346,8 @@
       "id": "23",
       "regionSite": "1-26",
       "name": "LaserforcePK, Port Kennedy, WA, AU",
-      "gamesTotal": 93979,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 94005,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -1402,8 +1402,8 @@
       "id": "446",
       "regionSite": "21-125",
       "name": "Laserland Cottbus, DE",
-      "gamesTotal": 9369,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 9370,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -2162,8 +2162,8 @@
       "id": "370",
       "regionSite": "7-14",
       "name": "Planet Laser, Bury St Edmunds, UK",
-      "gamesTotal": 8931,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 8935,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -2186,16 +2186,16 @@
       "id": "450",
       "regionSite": "42-1",
       "name": "Play3r5 Arcade, Nicosia, Cyprus",
-      "gamesTotal": 536,
-      "lastActivity": "2026-11-15",
+      "gamesTotal": 538,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
       "id": "399",
       "regionSite": "32-3",
       "name": "Playsquare Central Eastville, Thailand",
-      "gamesTotal": 1247,
-      "lastActivity": "2026-11-24",
+      "gamesTotal": 1271,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -2290,8 +2290,8 @@
       "id": "153",
       "regionSite": "1-58",
       "name": "Revolution Laser Arena, Wollongong, NSW, AU",
-      "gamesTotal": 41789,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 41821,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -2482,8 +2482,8 @@
       "id": "335",
       "regionSite": "20-6",
       "name": "STAR DOMS, Domazlice, CZ",
-      "gamesTotal": 54283,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 54328,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -2522,8 +2522,8 @@
       "id": "27",
       "regionSite": "1-30",
       "name": "Strike Bowling Entertainment Quarter, Moore Park, NSW, Australia",
-      "gamesTotal": 23,
-      "lastActivity": "2026-07-12",
+      "gamesTotal": 24,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -2570,8 +2570,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 4928,
-      "lastActivity": "2026-12-09",
+      "gamesTotal": 4952,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -2634,8 +2634,8 @@
       "id": "74",
       "regionSite": "4-23",
       "name": "The Fun Warehouse, Syracuse",
-      "gamesTotal": 85711,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 85712,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
@@ -2802,8 +2802,8 @@
       "id": "100",
       "regionSite": "4-60",
       "name": "Wunderland, Beaverton, OR, USA",
-      "gamesTotal": 795,
-      "lastActivity": "2026-12-02",
+      "gamesTotal": 796,
+      "lastActivity": "2026-12-11",
       "status": "active"
     },
     {
