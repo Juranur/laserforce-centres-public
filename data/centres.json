@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-13T05:02:38.939Z",
+  "lastUpdated": "2026-12-13T22:03:38.762Z",
   "totalCentres": 448,
   "activeCentres": 357,
   "retiredCentres": 91,
   "centresWithData": 446,
-  "lastCheckedIndex": 24,
+  "lastCheckedIndex": 299,
   "centres": [
     {
       "id": "159",
@@ -218,8 +218,8 @@
       "id": "289",
       "regionSite": "21-87",
       "name": "Baltic Lasertag, Neubrandenburg, DE",
-      "gamesTotal": 6001,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 6003,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -242,16 +242,16 @@
       "id": "262",
       "regionSite": "21-67",
       "name": "BBE Event GmbH, Leipzig, DE",
-      "gamesTotal": 1581,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 1592,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "482",
       "regionSite": "4-219",
       "name": "Bird Bowl Bowling Center, Miami, FL, United States",
-      "gamesTotal": 99,
-      "lastActivity": "2026-12-01",
+      "gamesTotal": 100,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -394,8 +394,8 @@
       "id": "186",
       "regionSite": "21-37",
       "name": "Call of Fun, Friedrichshafen, Germany",
-      "gamesTotal": 58275,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 58340,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -426,8 +426,8 @@
       "id": "249",
       "regionSite": "21-83",
       "name": "Code Red Lasertagarena, Kempten, DE",
-      "gamesTotal": 5684,
-      "lastActivity": "2026-11-28",
+      "gamesTotal": 5692,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -474,8 +474,8 @@
       "id": "508",
       "regionSite": "21-143",
       "name": "EasyJump Trampolinpark Schwerin, Germany",
-      "gamesTotal": 400,
-      "lastActivity": "2026-12-07",
+      "gamesTotal": 406,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -522,8 +522,8 @@
       "id": "268",
       "regionSite": "17-2",
       "name": "Experymentarium Arena Laser Games, Lodz, Poland",
-      "gamesTotal": 905,
-      "lastActivity": "2026-12-05",
+      "gamesTotal": 906,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -546,8 +546,8 @@
       "id": "358",
       "regionSite": "20-8",
       "name": "Fantasy Lasergame, Karlovy Vary, CZ",
-      "gamesTotal": 50722,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 50839,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -578,8 +578,8 @@
       "id": "209",
       "regionSite": "21-51",
       "name": "First Lasertag, Kornwestheim, DE",
-      "gamesTotal": 26769,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 26800,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -618,8 +618,8 @@
       "id": "452",
       "regionSite": "21-129",
       "name": "Freizeitarena Brilon, Germany",
-      "gamesTotal": 627,
-      "lastActivity": "2026-12-07",
+      "gamesTotal": 631,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -650,8 +650,8 @@
       "id": "470",
       "regionSite": "21-130",
       "name": "Fun Area Allgäu, Scheidegg, Germany",
-      "gamesTotal": 1816,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 1828,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -674,24 +674,24 @@
       "id": "494",
       "regionSite": "21-144",
       "name": "Fun Fabrik Dortmund, Germany",
-      "gamesTotal": 446,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 460,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "348",
       "regionSite": "21-104",
       "name": "Fun Laser Tag GmbH, Solingen, DE",
-      "gamesTotal": 9039,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 9055,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "309",
       "regionSite": "21-91",
       "name": "Fun Park Bergstrasse GmbH, Bensheim, DE",
-      "gamesTotal": 2538,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 2546,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -706,8 +706,8 @@
       "id": "192",
       "regionSite": "21-41",
       "name": "Fun Sport Area GmbH, Troisdorf, DE",
-      "gamesTotal": 37325,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 37332,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -746,8 +746,8 @@
       "id": "407",
       "regionSite": "21-117",
       "name": "Funnygolf Ettlingen, Ettlingen, DE",
-      "gamesTotal": 10658,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 10672,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -1034,7 +1034,7 @@
       "id": "130",
       "regionSite": "21-1",
       "name": "KNK eG, Mannheim, Germany",
-      "gamesTotal": 13307,
+      "gamesTotal": 13318,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1138,7 +1138,7 @@
       "id": "484",
       "regionSite": "21-140",
       "name": "Laser Heroes, Lingen, Germany",
-      "gamesTotal": 500,
+      "gamesTotal": 501,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1178,8 +1178,8 @@
       "id": "175",
       "regionSite": "21-31",
       "name": "Laser Tag Arena, Osnabrueck, Germany",
-      "gamesTotal": 17556,
-      "lastActivity": "2026-11-07",
+      "gamesTotal": 17559,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -1194,7 +1194,7 @@
       "id": "215",
       "regionSite": "21-55",
       "name": "Laser Tag Delmenhorst, DE",
-      "gamesTotal": 39176,
+      "gamesTotal": 39334,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1202,8 +1202,8 @@
       "id": "329",
       "regionSite": "21-97",
       "name": "Laser Tag Verden, Verden, DE",
-      "gamesTotal": 9625,
-      "lastActivity": "2026-12-11",
+      "gamesTotal": 9626,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -1226,7 +1226,7 @@
       "id": "152",
       "regionSite": "21-16",
       "name": "Laserabyss, Altenkirchen, DE",
-      "gamesTotal": 31289,
+      "gamesTotal": 31293,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1290,8 +1290,8 @@
       "id": "165",
       "regionSite": "21-26",
       "name": "Laserforce Gruenstadt",
-      "gamesTotal": 25739,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 25745,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -1346,7 +1346,7 @@
       "id": "23",
       "regionSite": "1-26",
       "name": "LaserforcePK, Port Kennedy, WA, AU",
-      "gamesTotal": 94013,
+      "gamesTotal": 94170,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1434,8 +1434,8 @@
       "id": "298",
       "regionSite": "21-88",
       "name": "Laserplex LaserTag Arena, Wuppertal, DE",
-      "gamesTotal": 10183,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 10189,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -1562,7 +1562,7 @@
       "id": "493",
       "regionSite": "21-141",
       "name": "Lasertag Geiseltal, Braunsbedra, Germany",
-      "gamesTotal": 1840,
+      "gamesTotal": 1847,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1586,7 +1586,7 @@
       "id": "179",
       "regionSite": "21-35",
       "name": "Lasertag Landau, Landau, Germany",
-      "gamesTotal": 8181,
+      "gamesTotal": 8201,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1610,7 +1610,7 @@
       "id": "455",
       "regionSite": "20-15",
       "name": "Laserwest, Klatovy, Plzeň, Czech Republic",
-      "gamesTotal": 4819,
+      "gamesTotal": 4823,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1618,23 +1618,23 @@
       "id": "191",
       "regionSite": "21-40",
       "name": "Laserzone Augsburg, Augsburg, DE",
-      "gamesTotal": 20683,
-      "lastActivity": "2026-12-07",
+      "gamesTotal": 20704,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "219",
       "regionSite": "21-60",
       "name": "Laserzone Bielefeld, Bielefeld, DE",
-      "gamesTotal": 62893,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 62934,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "339",
       "regionSite": "21-103",
       "name": "Laserzone Duisburg, Duisburg, DE",
-      "gamesTotal": 25294,
+      "gamesTotal": 25298,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1658,7 +1658,7 @@
       "id": "167",
       "regionSite": "21-28",
       "name": "Laserzone Essen1, Essen, DE",
-      "gamesTotal": 44363,
+      "gamesTotal": 44424,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1674,8 +1674,8 @@
       "id": "139",
       "regionSite": "21-7",
       "name": "Laserzone Frankfurt, Frankfurt, Germany",
-      "gamesTotal": 49757,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 49788,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -1706,7 +1706,7 @@
       "id": "212",
       "regionSite": "21-54",
       "name": "Laserzone Kiel, Kiel, DE",
-      "gamesTotal": 86507,
+      "gamesTotal": 86521,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1714,23 +1714,23 @@
       "id": "436",
       "regionSite": "21-126",
       "name": "Laserzone Köln, Köln-Ossendorf, Germany",
-      "gamesTotal": 9857,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 9902,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "330",
       "regionSite": "21-98",
       "name": "Laserzone Mainz, Mainz, DE",
-      "gamesTotal": 19212,
-      "lastActivity": "2026-11-25",
+      "gamesTotal": 19217,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "337",
       "regionSite": "21-101",
       "name": "Laserzone Monchengladbach, Monchengladbach, DE",
-      "gamesTotal": 40634,
+      "gamesTotal": 40795,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1762,24 +1762,24 @@
       "id": "485",
       "regionSite": "4-202",
       "name": "Launch Entertainment Herndon, Virginia, United States",
-      "gamesTotal": 341,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 342,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "398",
       "regionSite": "1-89",
       "name": "Lazer Blaze Joondalup, WA, AU",
-      "gamesTotal": 10832,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 10888,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "43",
       "regionSite": "1-49",
       "name": "Lazer Blaze Malaga, WA, AU",
-      "gamesTotal": 77115,
-      "lastActivity": "2026-12-03",
+      "gamesTotal": 77117,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -1802,8 +1802,8 @@
       "id": "174",
       "regionSite": "21-30",
       "name": "Legendary Lasertag, Giessen, DE",
-      "gamesTotal": 33028,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 33088,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -1850,7 +1850,7 @@
       "id": "70",
       "regionSite": "4-19",
       "name": "Loveland Laser Tag Fun Center",
-      "gamesTotal": 97311,
+      "gamesTotal": 97313,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -1954,16 +1954,16 @@
       "id": "457",
       "regionSite": "20-16",
       "name": "Mercuria Laser Game Luziny, Prague, CZ",
-      "gamesTotal": 8483,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 8485,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
       "id": "381",
       "regionSite": "20-10",
       "name": "Mercuria Laser Tag Liberec, Liberec, CZ",
-      "gamesTotal": 22007,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 22011,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -1994,7 +1994,7 @@
       "id": "426",
       "regionSite": "21-123",
       "name": "Mining Adventure World, Hamm, Germany",
-      "gamesTotal": 4402,
+      "gamesTotal": 4421,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -2066,8 +2066,8 @@
       "id": "310",
       "regionSite": "21-92",
       "name": "Nova Lasertag, Luneburg, DE",
-      "gamesTotal": 29981,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 30024,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -2138,7 +2138,7 @@
       "id": "361",
       "regionSite": "21-111",
       "name": "Paraplex Games GmbH, Zell Am Main, DE",
-      "gamesTotal": 28912,
+      "gamesTotal": 28993,
       "lastActivity": "2026-12-13",
       "status": "active"
     },
@@ -2146,8 +2146,8 @@
       "id": "306",
       "regionSite": "32-2",
       "name": "Park & Garden Co. Ltd, Bangkok, Thailand",
-      "gamesTotal": 10596,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 10617,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -2250,8 +2250,8 @@
       "id": "140",
       "regionSite": "21-8",
       "name": "PowerLaser, Stuttgart, Germany",
-      "gamesTotal": 18822,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 18963,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
@@ -2298,8 +2298,8 @@
       "id": "153",
       "regionSite": "1-58",
       "name": "Revolution Laser Arena, Wollongong, NSW, AU",
-      "gamesTotal": 41825,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 41916,
+      "lastActivity": "2026-12-13",
       "status": "active"
     },
     {
