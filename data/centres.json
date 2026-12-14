@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-13T22:03:38.762Z",
+  "lastUpdated": "2026-12-14T14:27:53.451Z",
   "totalCentres": 448,
   "activeCentres": 357,
   "retiredCentres": 91,
   "centresWithData": 446,
-  "lastCheckedIndex": 299,
+  "lastCheckedIndex": 215,
   "centres": [
     {
       "id": "159",
@@ -130,8 +130,8 @@
       "id": "180",
       "regionSite": "21-36",
       "name": "Alpha Laser Tag, Karlsruhe, DE",
-      "gamesTotal": 13546,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 13547,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -194,8 +194,8 @@
       "id": "372",
       "regionSite": "20-9",
       "name": "Aurora Lasergames, Kladno, CZ",
-      "gamesTotal": 100777,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 100793,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -250,8 +250,8 @@
       "id": "482",
       "regionSite": "4-219",
       "name": "Bird Bowl Bowling Center, Miami, FL, United States",
-      "gamesTotal": 100,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 104,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -906,8 +906,8 @@
       "id": "468",
       "regionSite": "4-206",
       "name": "Grand Station Entertainment, College Station, TX, United States",
-      "gamesTotal": 1352,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 1361,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -1162,8 +1162,8 @@
       "id": "278",
       "regionSite": "21-18",
       "name": "Laser Tag Arena Suhl, Suhl, DE",
-      "gamesTotal": 4570,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 4574,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -1282,8 +1282,8 @@
       "id": "2",
       "regionSite": "1-1",
       "name": "Laserforce Brisbane, QLD, AU",
-      "gamesTotal": 208890,
-      "lastActivity": "2026-12-09",
+      "gamesTotal": 208953,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -1346,8 +1346,8 @@
       "id": "23",
       "regionSite": "1-26",
       "name": "LaserforcePK, Port Kennedy, WA, AU",
-      "gamesTotal": 94170,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 94192,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -1434,8 +1434,8 @@
       "id": "298",
       "regionSite": "21-88",
       "name": "Laserplex LaserTag Arena, Wuppertal, DE",
-      "gamesTotal": 10189,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 10190,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -2458,8 +2458,8 @@
       "id": "432",
       "regionSite": "21-122",
       "name": "Space Magic, Aurich, DE",
-      "gamesTotal": 42,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 43,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -2490,8 +2490,8 @@
       "id": "335",
       "regionSite": "20-6",
       "name": "STAR DOMS, Domazlice, CZ",
-      "gamesTotal": 54433,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 55390,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -2578,8 +2578,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 4966,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 4979,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -2634,8 +2634,8 @@
       "id": "388",
       "regionSite": "4-173",
       "name": "The Edge, IL, USA",
-      "gamesTotal": 1794,
-      "lastActivity": "2026-11-16",
+      "gamesTotal": 1795,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
@@ -2826,8 +2826,8 @@
       "id": "328",
       "regionSite": "1-69",
       "name": "Wyncity Morwell, Morwell, VIC",
-      "gamesTotal": 1300,
-      "lastActivity": "2026-11-28",
+      "gamesTotal": 1305,
+      "lastActivity": "2026-12-14",
       "status": "active"
     },
     {
