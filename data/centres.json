@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-15T14:38:13.384Z",
+  "lastUpdated": "2026-12-16T09:16:01.347Z",
   "totalCentres": 448,
   "activeCentres": 357,
   "retiredCentres": 91,
   "centresWithData": 446,
-  "lastCheckedIndex": 133,
+  "lastCheckedIndex": 50,
   "centres": [
     {
       "id": "159",
       "regionSite": "21-22",
       "name": "3D Lasersports 2.0, Frechen, Gemany",
-      "gamesTotal": 35690,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 35692,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1090,16 +1090,16 @@
       "id": "402",
       "regionSite": "4-170",
       "name": "Laser Fun Zone, WA, USA",
-      "gamesTotal": 1784,
-      "lastActivity": "2026-11-14",
+      "gamesTotal": 1785,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
       "id": "128",
       "regionSite": "20-1",
       "name": "Laser Game Plzen, CZ",
-      "gamesTotal": 43926,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 43932,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1146,8 +1146,8 @@
       "id": "56",
       "regionSite": "4-2",
       "name": "Laser Mania, St George, UT, USA",
-      "gamesTotal": 43881,
-      "lastActivity": "2026-12-09",
+      "gamesTotal": 43943,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1194,8 +1194,8 @@
       "id": "215",
       "regionSite": "21-55",
       "name": "Laser Tag Delmenhorst, DE",
-      "gamesTotal": 39334,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 39339,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1258,8 +1258,8 @@
       "id": "53",
       "regionSite": "3-3",
       "name": "Laserforce Auckland",
-      "gamesTotal": 102803,
-      "lastActivity": "2026-12-02",
+      "gamesTotal": 102859,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1346,8 +1346,8 @@
       "id": "23",
       "regionSite": "1-26",
       "name": "LaserforcePK, Port Kennedy, WA, AU",
-      "gamesTotal": 94192,
-      "lastActivity": "2026-12-14",
+      "gamesTotal": 94194,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1386,8 +1386,8 @@
       "id": "352",
       "regionSite": "21-109",
       "name": "Laserland Bautzen, Bautzen, DE",
-      "gamesTotal": 35823,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 35826,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1402,16 +1402,16 @@
       "id": "446",
       "regionSite": "21-125",
       "name": "Laserland Cottbus, DE",
-      "gamesTotal": 9388,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 9401,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
       "id": "308",
       "regionSite": "21-90",
       "name": "Laserland, Dresden, DE",
-      "gamesTotal": 59794,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 59806,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1506,16 +1506,16 @@
       "id": "483",
       "regionSite": "21-139",
       "name": "Lasertag Bonn City, Bonn, Germany",
-      "gamesTotal": 324,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 339,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
       "id": "263",
       "regionSite": "21-86",
       "name": "Lasertag Bonn, Bonn, DE",
-      "gamesTotal": 15374,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 15380,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1554,16 +1554,16 @@
       "id": "178",
       "regionSite": "21-34",
       "name": "Lasertag Fun Center, Hannover, DE",
-      "gamesTotal": 18988,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 19063,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
       "id": "493",
       "regionSite": "21-141",
       "name": "Lasertag Geiseltal, Braunsbedra, Germany",
-      "gamesTotal": 1847,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 1853,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1642,16 +1642,16 @@
       "id": "143",
       "regionSite": "21-11",
       "name": "Laserzone Dusseldorf, Dusseldorf, Germany",
-      "gamesTotal": 38505,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 38551,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
       "id": "243",
       "regionSite": "21-76",
       "name": "Laserzone Essen Ost GmbH",
-      "gamesTotal": 87608,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 87637,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1690,8 +1690,8 @@
       "id": "246",
       "regionSite": "21-79",
       "name": "Laserzone Garching, Garching, DE",
-      "gamesTotal": 48685,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 48763,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1810,8 +1810,8 @@
       "id": "515",
       "regionSite": "38-2",
       "name": "LOG Lot Of Games Centro Commerciale Rescaldina, Italy",
-      "gamesTotal": 239,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 241,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1922,8 +1922,8 @@
       "id": "476",
       "regionSite": "21-137",
       "name": "Maxxarena Kirchheim, Germany",
-      "gamesTotal": 1785,
-      "lastActivity": "2026-12-15",
+      "gamesTotal": 1787,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -1954,16 +1954,16 @@
       "id": "457",
       "regionSite": "20-16",
       "name": "Mercuria Laser Game Luziny, Prague, CZ",
-      "gamesTotal": 8542,
-      "lastActivity": "2026-12-15",
+      "gamesTotal": 8596,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
       "id": "381",
       "regionSite": "20-10",
       "name": "Mercuria Laser Tag Liberec, Liberec, CZ",
-      "gamesTotal": 22014,
-      "lastActivity": "2026-12-15",
+      "gamesTotal": 22089,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -2066,8 +2066,8 @@
       "id": "310",
       "regionSite": "21-92",
       "name": "Nova Lasertag, Luneburg, DE",
-      "gamesTotal": 30024,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 30061,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
@@ -2546,8 +2546,8 @@
       "id": "357",
       "regionSite": "1-84",
       "name": "Strike Bowling Karrinyup, WA, Australia",
-      "gamesTotal": 157,
-      "lastActivity": "2026-10-18",
+      "gamesTotal": 158,
+      "lastActivity": "2026-12-16",
       "status": "active"
     },
     {
