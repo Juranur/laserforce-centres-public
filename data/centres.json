@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-17T13:36:06.318Z",
+  "lastUpdated": "2026-12-17T22:46:28.084Z",
   "totalCentres": 448,
   "activeCentres": 357,
   "retiredCentres": 91,
   "centresWithData": 446,
-  "lastCheckedIndex": 178,
+  "lastCheckedIndex": 99,
   "centres": [
     {
       "id": "159",
@@ -194,7 +194,7 @@
       "id": "372",
       "regionSite": "20-9",
       "name": "Aurora Lasergames, Kladno, CZ",
-      "gamesTotal": 100796,
+      "gamesTotal": 100799,
       "lastActivity": "2026-12-17",
       "status": "active"
     },
@@ -394,7 +394,7 @@
       "id": "186",
       "regionSite": "21-37",
       "name": "Call of Fun, Friedrichshafen, Germany",
-      "gamesTotal": 58430,
+      "gamesTotal": 58433,
       "lastActivity": "2026-12-17",
       "status": "active"
     },
@@ -650,8 +650,8 @@
       "id": "470",
       "regionSite": "21-130",
       "name": "Fun Area Allgäu, Scheidegg, Germany",
-      "gamesTotal": 1849,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 1852,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -674,8 +674,8 @@
       "id": "494",
       "regionSite": "21-144",
       "name": "Fun Fabrik Dortmund, Germany",
-      "gamesTotal": 461,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 462,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -1458,8 +1458,8 @@
       "id": "443",
       "regionSite": "26-3",
       "name": "Laserspace Alzira, Valencia, SP",
-      "gamesTotal": 146,
-      "lastActivity": "before 2026",
+      "gamesTotal": 156,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -1610,8 +1610,8 @@
       "id": "455",
       "regionSite": "20-15",
       "name": "Laserwest, Klatovy, Plzeň, Czech Republic",
-      "gamesTotal": 4823,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 4879,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -1650,8 +1650,8 @@
       "id": "243",
       "regionSite": "21-76",
       "name": "Laserzone Essen Ost GmbH",
-      "gamesTotal": 87637,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 87689,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -1690,8 +1690,8 @@
       "id": "246",
       "regionSite": "21-79",
       "name": "Laserzone Garching, Garching, DE",
-      "gamesTotal": 48776,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 48785,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -1706,7 +1706,7 @@
       "id": "212",
       "regionSite": "21-54",
       "name": "Laserzone Kiel, Kiel, DE",
-      "gamesTotal": 86621,
+      "gamesTotal": 86681,
       "lastActivity": "2026-12-17",
       "status": "active"
     },
@@ -1714,8 +1714,8 @@
       "id": "436",
       "regionSite": "21-126",
       "name": "Laserzone Köln, Köln-Ossendorf, Germany",
-      "gamesTotal": 9902,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 9906,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -1818,8 +1818,8 @@
       "id": "517",
       "regionSite": "38-3",
       "name": "LOG Lot Of Games Fiumicino, Italy",
-      "gamesTotal": 6,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 26,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -1938,8 +1938,8 @@
       "id": "292",
       "regionSite": "20-3",
       "name": "Mercuria Branik 1, Prague, CZ",
-      "gamesTotal": 43805,
-      "lastActivity": "2026-12-15",
+      "gamesTotal": 43809,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -1954,8 +1954,8 @@
       "id": "457",
       "regionSite": "20-16",
       "name": "Mercuria Laser Game Luziny, Prague, CZ",
-      "gamesTotal": 8596,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 8600,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -2138,8 +2138,8 @@
       "id": "361",
       "regionSite": "21-111",
       "name": "Paraplex Games GmbH, Zell Am Main, DE",
-      "gamesTotal": 28993,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 29005,
+      "lastActivity": "2026-12-17",
       "status": "active"
     },
     {
@@ -2170,7 +2170,7 @@
       "id": "370",
       "regionSite": "7-14",
       "name": "Planet Laser, Bury St Edmunds, UK",
-      "gamesTotal": 8975,
+      "gamesTotal": 8987,
       "lastActivity": "2026-12-17",
       "status": "active"
     },
@@ -2322,7 +2322,7 @@
       "id": "393",
       "regionSite": "20-13",
       "name": "Ricany Lasergame 2, Ricany, CZ",
-      "gamesTotal": 31306,
+      "gamesTotal": 31309,
       "lastActivity": "2026-12-17",
       "status": "active"
     },
@@ -2330,7 +2330,7 @@
       "id": "349",
       "regionSite": "20-7",
       "name": "Ricany Lasergame, Ricany, CZ",
-      "gamesTotal": 131642,
+      "gamesTotal": 131644,
       "lastActivity": "2026-12-17",
       "status": "active"
     },
