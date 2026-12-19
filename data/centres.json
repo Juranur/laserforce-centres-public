@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-18T22:38:11.597Z",
+  "lastUpdated": "2026-12-19T05:38:28.876Z",
   "totalCentres": 448,
   "activeCentres": 357,
   "retiredCentres": 91,
   "centresWithData": 446,
-  "lastCheckedIndex": 223,
+  "lastCheckedIndex": 149,
   "centres": [
     {
       "id": "159",
@@ -498,8 +498,8 @@
       "id": "440",
       "regionSite": "20-14",
       "name": "Esco Lasergame, Vokovice, Prague, Czech Republic",
-      "gamesTotal": 10684,
-      "lastActivity": "2026-12-18",
+      "gamesTotal": 10718,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -546,8 +546,8 @@
       "id": "358",
       "regionSite": "20-8",
       "name": "Fantasy Lasergame, Karlovy Vary, CZ",
-      "gamesTotal": 51246,
-      "lastActivity": "2026-12-18",
+      "gamesTotal": 51249,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -1074,8 +1074,8 @@
       "id": "177",
       "regionSite": "21-33",
       "name": "Laser Circus, Regensburg, DE",
-      "gamesTotal": 31025,
-      "lastActivity": "2026-12-18",
+      "gamesTotal": 31038,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -1146,8 +1146,8 @@
       "id": "56",
       "regionSite": "4-2",
       "name": "Laser Mania, St George, UT, USA",
-      "gamesTotal": 43943,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 43944,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -1802,8 +1802,8 @@
       "id": "174",
       "regionSite": "21-30",
       "name": "Legendary Lasertag, Giessen, DE",
-      "gamesTotal": 33137,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 33142,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -1818,16 +1818,16 @@
       "id": "517",
       "regionSite": "38-3",
       "name": "LOG Lot Of Games Fiumicino, Italy",
-      "gamesTotal": 26,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 50,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
       "id": "194",
       "regionSite": "21-43",
       "name": "Lola Lasertag GmbH, Hameln, DE",
-      "gamesTotal": 14098,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 14100,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -1850,8 +1850,8 @@
       "id": "70",
       "regionSite": "4-19",
       "name": "Loveland Laser Tag Fun Center",
-      "gamesTotal": 97455,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 97456,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -1954,8 +1954,8 @@
       "id": "457",
       "regionSite": "20-16",
       "name": "Mercuria Laser Game Luziny, Prague, CZ",
-      "gamesTotal": 8600,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 8604,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -1986,8 +1986,8 @@
       "id": "469",
       "regionSite": "20-17",
       "name": "Mercuria Pankrac, Prague, CZ",
-      "gamesTotal": 5414,
-      "lastActivity": "2026-12-15",
+      "gamesTotal": 5418,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -2138,8 +2138,8 @@
       "id": "361",
       "regionSite": "21-111",
       "name": "Paraplex Games GmbH, Zell Am Main, DE",
-      "gamesTotal": 29005,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 29013,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -2170,8 +2170,8 @@
       "id": "370",
       "regionSite": "7-14",
       "name": "Planet Laser, Bury St Edmunds, UK",
-      "gamesTotal": 8987,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 8990,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -2290,16 +2290,16 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 52,
-      "lastActivity": "2026-12-04",
+      "gamesTotal": 59,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
       "id": "153",
       "regionSite": "1-58",
       "name": "Revolution Laser Arena, Wollongong, NSW, AU",
-      "gamesTotal": 41988,
-      "lastActivity": "2026-12-15",
+      "gamesTotal": 41997,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -2322,8 +2322,8 @@
       "id": "393",
       "regionSite": "20-13",
       "name": "Ricany Lasergame 2, Ricany, CZ",
-      "gamesTotal": 31310,
-      "lastActivity": "2026-12-18",
+      "gamesTotal": 31311,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -2578,8 +2578,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 4980,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 4997,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -2642,8 +2642,8 @@
       "id": "74",
       "regionSite": "4-23",
       "name": "The Fun Warehouse, Syracuse",
-      "gamesTotal": 85720,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 85731,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
@@ -2826,8 +2826,8 @@
       "id": "328",
       "regionSite": "1-69",
       "name": "Wyncity Morwell, Morwell, VIC",
-      "gamesTotal": 1310,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 1312,
+      "lastActivity": "2026-12-19",
       "status": "active"
     },
     {
