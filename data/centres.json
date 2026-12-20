@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-19T21:56:48.032Z",
+  "lastUpdated": "2026-12-20T05:28:16.397Z",
   "totalCentres": 449,
   "activeCentres": 358,
   "retiredCentres": 91,
   "centresWithData": 447,
-  "lastCheckedIndex": 263,
+  "lastCheckedIndex": 192,
   "centres": [
     {
       "id": "159",
@@ -194,8 +194,8 @@
       "id": "372",
       "regionSite": "20-9",
       "name": "Aurora Lasergames, Kladno, CZ",
-      "gamesTotal": 100897,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 101004,
+      "lastActivity": "2026-12-20",
       "status": "active"
     },
     {
@@ -1194,8 +1194,8 @@
       "id": "215",
       "regionSite": "21-55",
       "name": "Laser Tag Delmenhorst, DE",
-      "gamesTotal": 39391,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 39397,
+      "lastActivity": "2026-12-20",
       "status": "active"
     },
     {
@@ -1386,8 +1386,8 @@
       "id": "352",
       "regionSite": "21-109",
       "name": "Laserland Bautzen, Bautzen, DE",
-      "gamesTotal": 35829,
-      "lastActivity": "2026-12-18",
+      "gamesTotal": 35835,
+      "lastActivity": "2026-12-20",
       "status": "active"
     },
     {
@@ -2178,8 +2178,8 @@
       "id": "370",
       "regionSite": "7-14",
       "name": "Planet Laser, Bury St Edmunds, UK",
-      "gamesTotal": 8990,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 9013,
+      "lastActivity": "2026-12-20",
       "status": "active"
     },
     {
@@ -2330,8 +2330,8 @@
       "id": "393",
       "regionSite": "20-13",
       "name": "Ricany Lasergame 2, Ricany, CZ",
-      "gamesTotal": 31311,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 31320,
+      "lastActivity": "2026-12-20",
       "status": "active"
     },
     {
@@ -2370,8 +2370,8 @@
       "id": "423",
       "regionSite": "21-121",
       "name": "Sax Racing GmbH, Schkeuditz, DE",
-      "gamesTotal": 118,
-      "lastActivity": "2026-11-29",
+      "gamesTotal": 119,
+      "lastActivity": "2026-12-20",
       "status": "active"
     },
     {
@@ -2594,8 +2594,8 @@
       "id": "111",
       "regionSite": "9-4",
       "name": "Syktyvkar, Russia",
-      "gamesTotal": 15498,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 15584,
+      "lastActivity": "2026-12-20",
       "status": "active"
     },
     {
@@ -2626,8 +2626,8 @@
       "id": "406",
       "regionSite": "4-110",
       "name": "The City Forum, Clarksville, TN, USA",
-      "gamesTotal": 1595,
-      "lastActivity": "2026-12-12",
+      "gamesTotal": 1597,
+      "lastActivity": "2026-12-20",
       "status": "active"
     },
     {
@@ -2650,8 +2650,8 @@
       "id": "74",
       "regionSite": "4-23",
       "name": "The Fun Warehouse, Syracuse",
-      "gamesTotal": 85731,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 85734,
+      "lastActivity": "2026-12-20",
       "status": "active"
     },
     {
