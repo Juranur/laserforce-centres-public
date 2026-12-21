@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-20T22:13:00.519Z",
+  "lastUpdated": "2026-12-21T05:52:53.806Z",
   "totalCentres": 449,
   "activeCentres": 358,
   "retiredCentres": 91,
   "centresWithData": 447,
-  "lastCheckedIndex": 316,
+  "lastCheckedIndex": 236,
   "centres": [
     {
       "id": "159",
@@ -34,8 +34,8 @@
       "id": "269",
       "regionSite": "19-3",
       "name": "Actionworld AG, Obfelden, CHE",
-      "gamesTotal": 16822,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 16831,
+      "lastActivity": "2026-12-21",
       "status": "active"
     },
     {
@@ -162,8 +162,8 @@
       "id": "430",
       "regionSite": "21-124",
       "name": "Arcadia Lasertag Reutlingen, Reutlingen, DE",
-      "gamesTotal": 4454,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 4545,
+      "lastActivity": "2026-12-21",
       "status": "active"
     },
     {
@@ -930,8 +930,8 @@
       "id": "87",
       "regionSite": "4-43",
       "name": "Invasion Laser Tag, San Marcos, CA, US",
-      "gamesTotal": 70902,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 70928,
+      "lastActivity": "2026-12-21",
       "status": "active"
     },
     {
@@ -1130,8 +1130,8 @@
       "id": "218",
       "regionSite": "21-59",
       "name": "Laser Heroes GmbH, Bremerhaven, DE",
-      "gamesTotal": 8865,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 8866,
+      "lastActivity": "2026-12-21",
       "status": "active"
     },
     {
@@ -1706,16 +1706,16 @@
       "id": "212",
       "regionSite": "21-54",
       "name": "Laserzone Kiel, Kiel, DE",
-      "gamesTotal": 86709,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 86735,
+      "lastActivity": "2026-12-21",
       "status": "active"
     },
     {
       "id": "436",
       "regionSite": "21-126",
       "name": "Laserzone Köln, Köln-Ossendorf, Germany",
-      "gamesTotal": 9998,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 10002,
+      "lastActivity": "2026-12-21",
       "status": "active"
     },
     {
@@ -1802,16 +1802,8 @@
       "id": "174",
       "regionSite": "21-30",
       "name": "Legendary Lasertag, Giessen, DE",
-      "gamesTotal": 33147,
-      "lastActivity": "2026-12-19",
-      "status": "active"
-    },
-    {
-      "id": "515",
-      "regionSite": "38-2",
-      "name": "LOG Lot Of Games Centro Commerciale Rescaldina, Italy",
-      "gamesTotal": 253,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 33170,
+      "lastActivity": "2026-12-21",
       "status": "active"
     },
     {
@@ -1819,6 +1811,14 @@
       "regionSite": "38-3",
       "name": "LOG Lot Of Games Fiumicino, Italy",
       "gamesTotal": 159,
+      "lastActivity": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "id": "515",
+      "regionSite": "38-2",
+      "name": "LOG Lot Of Games Rescaldina, Italy",
+      "gamesTotal": 253,
       "lastActivity": "2026-12-20",
       "status": "active"
     },
@@ -2802,8 +2802,8 @@
       "id": "387",
       "regionSite": "21-112",
       "name": "World of Lasertag GmbH, Kaiserslautern, DE",
-      "gamesTotal": 497,
-      "lastActivity": "2026-12-02",
+      "gamesTotal": 499,
+      "lastActivity": "2026-12-21",
       "status": "active"
     },
     {
