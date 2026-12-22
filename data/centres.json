@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-22T01:08:57.781Z",
+  "lastUpdated": "2026-12-22T14:38:45.524Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 447,
-  "lastCheckedIndex": 69,
+  "lastCheckedIndex": 352,
   "centres": [
     {
       "id": "159",
@@ -690,8 +690,8 @@
       "id": "309",
       "regionSite": "21-91",
       "name": "Fun Park Bergstrasse GmbH, Bensheim, DE",
-      "gamesTotal": 2553,
-      "lastActivity": "2026-12-21",
+      "gamesTotal": 2555,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -706,8 +706,8 @@
       "id": "192",
       "regionSite": "21-41",
       "name": "Fun Sport Area GmbH, Troisdorf, DE",
-      "gamesTotal": 37443,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 37540,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -778,8 +778,8 @@
       "id": "291",
       "regionSite": "7-9",
       "name": "Funstation Ltd, Edinburgh, Scotland",
-      "gamesTotal": 7266,
-      "lastActivity": "2026-12-08",
+      "gamesTotal": 7267,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -850,8 +850,8 @@
       "id": "83",
       "regionSite": "4-37",
       "name": "Game On Social Hub, Kenner, LA, US",
-      "gamesTotal": 2901,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 2919,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -898,16 +898,16 @@
       "id": "507",
       "regionSite": "20-20",
       "name": "Gladiators Laser Game, Brandýs nad Labem-Stará Boleslav, Czech Republic",
-      "gamesTotal": 331,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 334,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
       "id": "468",
       "regionSite": "4-206",
       "name": "Grand Station Entertainment, College Station, TX, United States",
-      "gamesTotal": 1364,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 1369,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -930,8 +930,8 @@
       "id": "87",
       "regionSite": "4-43",
       "name": "Invasion Laser Tag, San Marcos, CA, US",
-      "gamesTotal": 71011,
-      "lastActivity": "2026-12-21",
+      "gamesTotal": 71014,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -1034,8 +1034,8 @@
       "id": "130",
       "regionSite": "21-1",
       "name": "KNK eG, Mannheim, Germany",
-      "gamesTotal": 13318,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 13322,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -1090,16 +1090,16 @@
       "id": "402",
       "regionSite": "4-170",
       "name": "Laser Fun Zone, WA, USA",
-      "gamesTotal": 1785,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 1786,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
       "id": "128",
       "regionSite": "20-1",
       "name": "Laser Game Plzen, CZ",
-      "gamesTotal": 43933,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 43942,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -1258,8 +1258,8 @@
       "id": "53",
       "regionSite": "3-3",
       "name": "Laserforce Auckland",
-      "gamesTotal": 102859,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 102899,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -1362,8 +1362,8 @@
       "id": "498",
       "regionSite": "20-18",
       "name": "Lasergame Beroun, Czech Republic",
-      "gamesTotal": 5256,
-      "lastActivity": "2026-12-06",
+      "gamesTotal": 5258,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -1394,7 +1394,7 @@
       "id": "478",
       "regionSite": "21-138",
       "name": "Laserland Chemnitz, Germany",
-      "gamesTotal": 1569,
+      "gamesTotal": 1572,
       "lastActivity": "2026-12-22",
       "status": "active"
     },
@@ -1562,7 +1562,7 @@
       "id": "493",
       "regionSite": "21-141",
       "name": "Lasertag Geiseltal, Braunsbedra, Germany",
-      "gamesTotal": 1886,
+      "gamesTotal": 1895,
       "lastActivity": "2026-12-22",
       "status": "active"
     },
@@ -1698,16 +1698,16 @@
       "id": "448",
       "regionSite": "21-127",
       "name": "Laserzone Hamburg, Germany",
-      "gamesTotal": 5122,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 5140,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
       "id": "212",
       "regionSite": "21-54",
       "name": "Laserzone Kiel, Kiel, DE",
-      "gamesTotal": 86735,
-      "lastActivity": "2026-12-21",
+      "gamesTotal": 86747,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -1802,8 +1802,8 @@
       "id": "174",
       "regionSite": "21-30",
       "name": "Legendary Lasertag, Giessen, DE",
-      "gamesTotal": 33170,
-      "lastActivity": "2026-12-21",
+      "gamesTotal": 33172,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -1946,7 +1946,7 @@
       "id": "292",
       "regionSite": "20-3",
       "name": "Mercuria Branik 1, Prague, CZ",
-      "gamesTotal": 43863,
+      "gamesTotal": 43864,
       "lastActivity": "2026-12-22",
       "status": "active"
     },
@@ -2178,7 +2178,7 @@
       "id": "370",
       "regionSite": "7-14",
       "name": "Planet Laser, Bury St Edmunds, UK",
-      "gamesTotal": 9027,
+      "gamesTotal": 9029,
       "lastActivity": "2026-12-22",
       "status": "active"
     },
@@ -2338,8 +2338,8 @@
       "id": "349",
       "regionSite": "20-7",
       "name": "Ricany Lasergame, Ricany, CZ",
-      "gamesTotal": 131686,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 131691,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
@@ -2586,8 +2586,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5043,
-      "lastActivity": "2026-12-21",
+      "gamesTotal": 5045,
+      "lastActivity": "2026-12-22",
       "status": "active"
     },
     {
