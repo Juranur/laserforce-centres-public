@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-23T06:31:43.854Z",
+  "lastUpdated": "2026-12-23T14:20:03.069Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
-  "centresWithData": 447,
-  "lastCheckedIndex": 269,
+  "centresWithData": 448,
+  "lastCheckedIndex": 183,
   "centres": [
     {
       "id": "159",
@@ -474,7 +474,7 @@
       "id": "508",
       "regionSite": "21-143",
       "name": "EasyJump Trampolinpark Schwerin, Germany",
-      "gamesTotal": 426,
+      "gamesTotal": 438,
       "lastActivity": "2026-12-23",
       "status": "active"
     },
@@ -690,16 +690,16 @@
       "id": "309",
       "regionSite": "21-91",
       "name": "Fun Park Bergstrasse GmbH, Bensheim, DE",
-      "gamesTotal": 2555,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 2556,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
       "id": "383",
       "regionSite": "1-87",
       "name": "Fun Planet, Kialla, VIC, AU",
-      "gamesTotal": 309,
-      "lastActivity": "2026-12-17",
+      "gamesTotal": 310,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
@@ -898,7 +898,7 @@
       "id": "507",
       "regionSite": "20-20",
       "name": "Gladiators Laser Game, Brandýs nad Labem-Stará Boleslav, Czech Republic",
-      "gamesTotal": 349,
+      "gamesTotal": 353,
       "lastActivity": "2026-12-23",
       "status": "active"
     },
@@ -1130,7 +1130,7 @@
       "id": "218",
       "regionSite": "21-59",
       "name": "Laser Heroes GmbH, Bremerhaven, DE",
-      "gamesTotal": 8867,
+      "gamesTotal": 8868,
       "lastActivity": "2026-12-23",
       "status": "active"
     },
@@ -1402,16 +1402,16 @@
       "id": "446",
       "regionSite": "21-125",
       "name": "Laserland Cottbus, DE",
-      "gamesTotal": 9444,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 9459,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
       "id": "308",
       "regionSite": "21-90",
       "name": "Laserland, Dresden, DE",
-      "gamesTotal": 59842,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 59846,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
@@ -1426,8 +1426,8 @@
       "id": "343",
       "regionSite": "21-102",
       "name": "LASERPLEX - LaserTag Arena Leverkusen, DE",
-      "gamesTotal": 11913,
-      "lastActivity": "2026-11-22",
+      "gamesTotal": 11915,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
@@ -2178,8 +2178,8 @@
       "id": "370",
       "regionSite": "7-14",
       "name": "Planet Laser, Bury St Edmunds, UK",
-      "gamesTotal": 9029,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 9031,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
@@ -2298,8 +2298,8 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 145,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 165,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
@@ -2330,16 +2330,16 @@
       "id": "393",
       "regionSite": "20-13",
       "name": "Ricany Lasergame 2, Ricany, CZ",
-      "gamesTotal": 31401,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 31582,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
       "id": "349",
       "regionSite": "20-7",
       "name": "Ricany Lasergame, Ricany, CZ",
-      "gamesTotal": 131691,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 131829,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
@@ -2570,8 +2570,8 @@
       "id": "30",
       "regionSite": "1-33",
       "name": "Strike Bowling Melbourne Central, VIC, Australia",
-      "gamesTotal": 4100,
-      "lastActivity": "2026-10-15",
+      "gamesTotal": 4101,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
@@ -2586,8 +2586,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5045,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 5051,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
@@ -2626,8 +2626,8 @@
       "id": "519",
       "regionSite": "4-239",
       "name": "The Castle Fun Center, Chester, NY, United States",
-      "gamesTotal": 0,
-      "lastActivity": "before 2026",
+      "gamesTotal": 2,
+      "lastActivity": "2026-12-23",
       "status": "active"
     },
     {
