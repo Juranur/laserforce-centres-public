@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-24T14:28:02.775Z",
+  "lastUpdated": "2026-12-24T23:30:26.291Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 297,
+  "lastCheckedIndex": 215,
   "centres": [
     {
       "id": "159",
@@ -1330,8 +1330,8 @@
       "id": "416",
       "regionSite": "7-19",
       "name": "Laserforce Preston, Preston, UK",
-      "gamesTotal": 148,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 150,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1626,8 +1626,8 @@
       "id": "219",
       "regionSite": "21-60",
       "name": "Laserzone Bielefeld, Bielefeld, DE",
-      "gamesTotal": 63044,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 63050,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1674,8 +1674,8 @@
       "id": "139",
       "regionSite": "21-7",
       "name": "Laserzone Frankfurt, Frankfurt, Germany",
-      "gamesTotal": 49805,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 49843,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1730,8 +1730,8 @@
       "id": "337",
       "regionSite": "21-101",
       "name": "Laserzone Monchengladbach, Monchengladbach, DE",
-      "gamesTotal": 40962,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 40965,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2586,7 +2586,7 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5053,
+      "gamesTotal": 5070,
       "lastActivity": "2026-12-24",
       "status": "active"
     },
@@ -2634,8 +2634,8 @@
       "id": "406",
       "regionSite": "4-110",
       "name": "The City Forum, Clarksville, TN, USA",
-      "gamesTotal": 1597,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 1599,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
