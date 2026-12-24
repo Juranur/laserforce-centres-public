@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-23T23:36:28.082Z",
+  "lastUpdated": "2026-12-24T06:34:43.250Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 105,
+  "lastCheckedIndex": 22,
   "centres": [
     {
       "id": "159",
@@ -898,16 +898,16 @@
       "id": "507",
       "regionSite": "20-20",
       "name": "Gladiators Laser Game, Brandýs nad Labem-Stará Boleslav, Czech Republic",
-      "gamesTotal": 353,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 356,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
       "id": "468",
       "regionSite": "4-206",
       "name": "Grand Station Entertainment, College Station, TX, United States",
-      "gamesTotal": 1371,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 1372,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -930,8 +930,8 @@
       "id": "87",
       "regionSite": "4-43",
       "name": "Invasion Laser Tag, San Marcos, CA, US",
-      "gamesTotal": 71017,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 71018,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1034,8 +1034,8 @@
       "id": "130",
       "regionSite": "21-1",
       "name": "KNK eG, Mannheim, Germany",
-      "gamesTotal": 13322,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 13329,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1074,8 +1074,8 @@
       "id": "177",
       "regionSite": "21-33",
       "name": "Laser Circus, Regensburg, DE",
-      "gamesTotal": 31072,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 31073,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1138,8 +1138,8 @@
       "id": "484",
       "regionSite": "21-140",
       "name": "Laser Heroes, Lingen, Germany",
-      "gamesTotal": 506,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 507,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1162,8 +1162,8 @@
       "id": "278",
       "regionSite": "21-18",
       "name": "Laser Tag Arena Suhl, Suhl, DE",
-      "gamesTotal": 4600,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 4604,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1194,8 +1194,8 @@
       "id": "215",
       "regionSite": "21-55",
       "name": "Laser Tag Delmenhorst, DE",
-      "gamesTotal": 39593,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 39605,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1362,8 +1362,8 @@
       "id": "498",
       "regionSite": "20-18",
       "name": "Lasergame Beroun, Czech Republic",
-      "gamesTotal": 5265,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 5266,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1386,16 +1386,16 @@
       "id": "352",
       "regionSite": "21-109",
       "name": "Laserland Bautzen, Bautzen, DE",
-      "gamesTotal": 35843,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 35844,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
       "id": "478",
       "regionSite": "21-138",
       "name": "Laserland Chemnitz, Germany",
-      "gamesTotal": 1572,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 1573,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1410,8 +1410,8 @@
       "id": "308",
       "regionSite": "21-90",
       "name": "Laserland, Dresden, DE",
-      "gamesTotal": 59846,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 59848,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -1426,16 +1426,16 @@
       "id": "343",
       "regionSite": "21-102",
       "name": "LASERPLEX - LaserTag Arena Leverkusen, DE",
-      "gamesTotal": 11915,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 11917,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
       "id": "298",
       "regionSite": "21-88",
       "name": "Laserplex LaserTag Arena, Wuppertal, DE",
-      "gamesTotal": 10201,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 10206,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2034,8 +2034,8 @@
       "id": "505",
       "regionSite": "4-235",
       "name": "Monster Mini Golf Mount Lake Terrace, WA, United States",
-      "gamesTotal": 36,
-      "lastActivity": "2026-12-15",
+      "gamesTotal": 37,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2146,8 +2146,8 @@
       "id": "361",
       "regionSite": "21-111",
       "name": "Paraplex Games GmbH, Zell Am Main, DE",
-      "gamesTotal": 29157,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 29158,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2266,8 +2266,8 @@
       "id": "491",
       "regionSite": "4-220",
       "name": "PrimeTime Family Entertainment Center, Abilene, TX, United States",
-      "gamesTotal": 270,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 271,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2298,8 +2298,8 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 165,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 167,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2338,8 +2338,8 @@
       "id": "349",
       "regionSite": "20-7",
       "name": "Ricany Lasergame, Ricany, CZ",
-      "gamesTotal": 131829,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 131852,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2450,8 +2450,8 @@
       "id": "424",
       "regionSite": "4-120",
       "name": "Slackers Family Fun Center, Benton Harbor, MI, USA",
-      "gamesTotal": 696,
-      "lastActivity": "2026-11-24",
+      "gamesTotal": 698,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2530,8 +2530,8 @@
       "id": "20",
       "regionSite": "1-23",
       "name": "Strike Bowling Chatswood, NSW, Australia",
-      "gamesTotal": 304,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 306,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2586,8 +2586,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5051,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 5053,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2674,8 +2674,8 @@
       "id": "413",
       "regionSite": "4-181",
       "name": "The Rush Funplex, Pleasant View, UT, USA",
-      "gamesTotal": 309,
-      "lastActivity": "2026-12-10",
+      "gamesTotal": 310,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
@@ -2818,8 +2818,8 @@
       "id": "445",
       "regionSite": "4-192",
       "name": "Wunderland Salem, Salem OR, United States",
-      "gamesTotal": 889,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 897,
+      "lastActivity": "2026-12-24",
       "status": "active"
     },
     {
