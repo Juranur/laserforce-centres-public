@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-25T06:24:59.816Z",
+  "lastUpdated": "2026-12-25T14:18:37.177Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 133,
+  "lastCheckedIndex": 48,
   "centres": [
     {
       "id": "159",
@@ -1930,8 +1930,8 @@
       "id": "476",
       "regionSite": "21-137",
       "name": "Maxxarena Kirchheim, Germany",
-      "gamesTotal": 1811,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 1813,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
@@ -2154,7 +2154,7 @@
       "id": "306",
       "regionSite": "32-2",
       "name": "Park & Garden Co. Ltd, Bangkok, Thailand",
-      "gamesTotal": 10663,
+      "gamesTotal": 10675,
       "lastActivity": "2026-12-25",
       "status": "active"
     },
@@ -2298,7 +2298,7 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 171,
+      "gamesTotal": 173,
       "lastActivity": "2026-12-25",
       "status": "active"
     },
@@ -2338,8 +2338,8 @@
       "id": "349",
       "regionSite": "20-7",
       "name": "Ricany Lasergame, Ricany, CZ",
-      "gamesTotal": 131852,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 131914,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
@@ -2586,8 +2586,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5070,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 5225,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
