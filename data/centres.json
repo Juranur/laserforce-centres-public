@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-25T14:18:37.177Z",
+  "lastUpdated": "2026-12-25T23:31:05.723Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 48,
+  "lastCheckedIndex": 326,
   "centres": [
     {
       "id": "159",
@@ -450,8 +450,8 @@
       "id": "210",
       "regionSite": "21-52",
       "name": "District 44 GmbH, Grundau-Lieblos, DE",
-      "gamesTotal": 18097,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 18137,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
@@ -570,8 +570,8 @@
       "id": "411",
       "regionSite": "4-161",
       "name": "Fiesta Fun Center, St. George, UT, USA",
-      "gamesTotal": 60,
-      "lastActivity": "2026-11-25",
+      "gamesTotal": 62,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
@@ -1074,8 +1074,8 @@
       "id": "177",
       "regionSite": "21-33",
       "name": "Laser Circus, Regensburg, DE",
-      "gamesTotal": 31073,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 31076,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
@@ -1618,16 +1618,16 @@
       "id": "191",
       "regionSite": "21-40",
       "name": "Laserzone Augsburg, Augsburg, DE",
-      "gamesTotal": 20742,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 20766,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
       "id": "219",
       "regionSite": "21-60",
       "name": "Laserzone Bielefeld, Bielefeld, DE",
-      "gamesTotal": 63050,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 63064,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
@@ -2146,8 +2146,8 @@
       "id": "361",
       "regionSite": "21-111",
       "name": "Paraplex Games GmbH, Zell Am Main, DE",
-      "gamesTotal": 29158,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 29162,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
@@ -2330,8 +2330,8 @@
       "id": "393",
       "regionSite": "20-13",
       "name": "Ricany Lasergame 2, Ricany, CZ",
-      "gamesTotal": 31627,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 31703,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
