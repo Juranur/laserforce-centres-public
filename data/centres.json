@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-24T23:30:26.291Z",
+  "lastUpdated": "2026-12-25T06:24:59.816Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 215,
+  "lastCheckedIndex": 133,
   "centres": [
     {
       "id": "159",
@@ -2154,8 +2154,8 @@
       "id": "306",
       "regionSite": "32-2",
       "name": "Park & Garden Co. Ltd, Bangkok, Thailand",
-      "gamesTotal": 10651,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 10663,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
@@ -2298,8 +2298,8 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 167,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 171,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
@@ -2818,8 +2818,8 @@
       "id": "445",
       "regionSite": "4-192",
       "name": "Wunderland Salem, Salem OR, United States",
-      "gamesTotal": 897,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 898,
+      "lastActivity": "2026-12-25",
       "status": "active"
     },
     {
