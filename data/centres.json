@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-25T23:31:05.723Z",
+  "lastUpdated": "2026-12-26T06:20:47.308Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 326,
+  "lastCheckedIndex": 246,
   "centres": [
     {
       "id": "159",
@@ -394,8 +394,8 @@
       "id": "186",
       "regionSite": "21-37",
       "name": "Call of Fun, Friedrichshafen, Germany",
-      "gamesTotal": 58570,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 58574,
+      "lastActivity": "2026-12-26",
       "status": "active"
     },
     {
@@ -1074,8 +1074,8 @@
       "id": "177",
       "regionSite": "21-33",
       "name": "Laser Circus, Regensburg, DE",
-      "gamesTotal": 31076,
-      "lastActivity": "2026-12-25",
+      "gamesTotal": 31078,
+      "lastActivity": "2026-12-26",
       "status": "active"
     },
     {
@@ -1394,8 +1394,8 @@
       "id": "478",
       "regionSite": "21-138",
       "name": "Laserland Chemnitz, Germany",
-      "gamesTotal": 1573,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 1587,
+      "lastActivity": "2026-12-26",
       "status": "active"
     },
     {
@@ -1818,8 +1818,8 @@
       "id": "515",
       "regionSite": "38-2",
       "name": "LOG Lot Of Games Rescaldina, Italy",
-      "gamesTotal": 259,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 260,
+      "lastActivity": "2026-12-26",
       "status": "active"
     },
     {
