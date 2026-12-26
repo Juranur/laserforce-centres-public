@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-26T06:20:47.308Z",
+  "lastUpdated": "2026-12-26T13:36:40.709Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 246,
+  "lastCheckedIndex": 161,
   "centres": [
     {
       "id": "159",
@@ -394,7 +394,7 @@
       "id": "186",
       "regionSite": "21-37",
       "name": "Call of Fun, Friedrichshafen, Germany",
-      "gamesTotal": 58574,
+      "gamesTotal": 58576,
       "lastActivity": "2026-12-26",
       "status": "active"
     },
@@ -906,8 +906,8 @@
       "id": "468",
       "regionSite": "4-206",
       "name": "Grand Station Entertainment, College Station, TX, United States",
-      "gamesTotal": 1372,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 1374,
+      "lastActivity": "2026-12-26",
       "status": "active"
     },
     {
@@ -1034,8 +1034,8 @@
       "id": "130",
       "regionSite": "21-1",
       "name": "KNK eG, Mannheim, Germany",
-      "gamesTotal": 13329,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 13335,
+      "lastActivity": "2026-12-26",
       "status": "active"
     },
     {
@@ -2154,8 +2154,8 @@
       "id": "306",
       "regionSite": "32-2",
       "name": "Park & Garden Co. Ltd, Bangkok, Thailand",
-      "gamesTotal": 10675,
-      "lastActivity": "2026-12-25",
+      "gamesTotal": 10698,
+      "lastActivity": "2026-12-26",
       "status": "active"
     },
     {
@@ -2298,8 +2298,8 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 173,
-      "lastActivity": "2026-12-25",
+      "gamesTotal": 182,
+      "lastActivity": "2026-12-26",
       "status": "active"
     },
     {
@@ -2586,8 +2586,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5225,
-      "lastActivity": "2026-12-25",
+      "gamesTotal": 5272,
+      "lastActivity": "2026-12-26",
       "status": "active"
     },
     {
