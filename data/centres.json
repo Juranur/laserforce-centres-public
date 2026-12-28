@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-27T22:51:52.585Z",
+  "lastUpdated": "2026-12-28T06:40:34.900Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 212,
+  "lastCheckedIndex": 128,
   "centres": [
     {
       "id": "159",
@@ -394,8 +394,8 @@
       "id": "186",
       "regionSite": "21-37",
       "name": "Call of Fun, Friedrichshafen, Germany",
-      "gamesTotal": 58591,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 58666,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -578,8 +578,8 @@
       "id": "209",
       "regionSite": "21-51",
       "name": "First Lasertag, Kornwestheim, DE",
-      "gamesTotal": 26816,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 26836,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -674,8 +674,8 @@
       "id": "494",
       "regionSite": "21-144",
       "name": "Fun Fabrik Dortmund, Germany",
-      "gamesTotal": 475,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 478,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -890,8 +890,8 @@
       "id": "465",
       "regionSite": "21-128",
       "name": "Giga Live, Brandenburg an der Havel, Germany",
-      "gamesTotal": 2592,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 2608,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -930,8 +930,8 @@
       "id": "87",
       "regionSite": "4-43",
       "name": "Invasion Laser Tag, San Marcos, CA, US",
-      "gamesTotal": 71023,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 71129,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -1730,8 +1730,8 @@
       "id": "337",
       "regionSite": "21-101",
       "name": "Laserzone Monchengladbach, Monchengladbach, DE",
-      "gamesTotal": 40985,
-      "lastActivity": "2026-12-26",
+      "gamesTotal": 40987,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -1770,16 +1770,16 @@
       "id": "398",
       "regionSite": "1-89",
       "name": "Lazer Blaze Joondalup, WA, AU",
-      "gamesTotal": 10934,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 10994,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
       "id": "43",
       "regionSite": "1-49",
       "name": "Lazer Blaze Malaga, WA, AU",
-      "gamesTotal": 77117,
-      "lastActivity": "2026-12-13",
+      "gamesTotal": 77133,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -1794,40 +1794,40 @@
       "id": "97",
       "regionSite": "4-56",
       "name": "Lazertag Extreme, CA, USA",
-      "gamesTotal": 3292,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 3293,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
       "id": "174",
       "regionSite": "21-30",
       "name": "Legendary Lasertag, Giessen, DE",
-      "gamesTotal": 33240,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 33255,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
       "id": "517",
       "regionSite": "38-3",
       "name": "LOG Lot Of Games Fiumicino, Italy",
-      "gamesTotal": 223,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 239,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
       "id": "515",
       "regionSite": "38-2",
       "name": "LOG Lot Of Games Rescaldina, Italy",
-      "gamesTotal": 264,
-      "lastActivity": "2026-12-26",
+      "gamesTotal": 280,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
       "id": "194",
       "regionSite": "21-43",
       "name": "Lola Lasertag GmbH, Hameln, DE",
-      "gamesTotal": 14100,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 14101,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -1858,8 +1858,8 @@
       "id": "70",
       "regionSite": "4-19",
       "name": "Loveland Laser Tag Fun Center",
-      "gamesTotal": 97563,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 97583,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -1962,8 +1962,8 @@
       "id": "457",
       "regionSite": "20-16",
       "name": "Mercuria Laser Game Luziny, Prague, CZ",
-      "gamesTotal": 8799,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 8801,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -2034,8 +2034,8 @@
       "id": "505",
       "regionSite": "4-235",
       "name": "Monster Mini Golf Mount Lake Terrace, WA, United States",
-      "gamesTotal": 37,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 41,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -2074,8 +2074,8 @@
       "id": "310",
       "regionSite": "21-92",
       "name": "Nova Lasertag, Luneburg, DE",
-      "gamesTotal": 30099,
-      "lastActivity": "2026-12-26",
+      "gamesTotal": 30197,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -2146,16 +2146,16 @@
       "id": "361",
       "regionSite": "21-111",
       "name": "Paraplex Games GmbH, Zell Am Main, DE",
-      "gamesTotal": 29162,
-      "lastActivity": "2026-12-25",
+      "gamesTotal": 29299,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
       "id": "306",
       "regionSite": "32-2",
       "name": "Park & Garden Co. Ltd, Bangkok, Thailand",
-      "gamesTotal": 10698,
-      "lastActivity": "2026-12-26",
+      "gamesTotal": 10736,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -2178,8 +2178,8 @@
       "id": "370",
       "regionSite": "7-14",
       "name": "Planet Laser, Bury St Edmunds, UK",
-      "gamesTotal": 9040,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 9044,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -2210,8 +2210,8 @@
       "id": "399",
       "regionSite": "32-3",
       "name": "Playsquare Central Eastville, Thailand",
-      "gamesTotal": 1271,
-      "lastActivity": "2026-12-11",
+      "gamesTotal": 1301,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -2298,8 +2298,8 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 188,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 192,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -2586,8 +2586,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5332,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 5344,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -2650,8 +2650,8 @@
       "id": "388",
       "regionSite": "4-173",
       "name": "The Edge, IL, USA",
-      "gamesTotal": 1795,
-      "lastActivity": "2026-12-14",
+      "gamesTotal": 1813,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
@@ -2842,8 +2842,8 @@
       "id": "328",
       "regionSite": "1-69",
       "name": "Wyncity Morwell, Morwell, VIC",
-      "gamesTotal": 1316,
-      "lastActivity": "2026-12-20",
+      "gamesTotal": 1317,
+      "lastActivity": "2026-12-28",
       "status": "active"
     },
     {
