@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-30T00:11:42.425Z",
+  "lastUpdated": "2026-12-30T06:42:54.783Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 155,
+  "lastCheckedIndex": 73,
   "centres": [
     {
       "id": "159",
       "regionSite": "21-22",
       "name": "3D Lasersports 2.0, Frechen, Gemany",
-      "gamesTotal": 35858,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 35859,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -394,8 +394,8 @@
       "id": "186",
       "regionSite": "21-37",
       "name": "Call of Fun, Friedrichshafen, Germany",
-      "gamesTotal": 58681,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 58686,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -546,8 +546,8 @@
       "id": "358",
       "regionSite": "20-8",
       "name": "Fantasy Lasergame, Karlovy Vary, CZ",
-      "gamesTotal": 51662,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 51788,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -570,8 +570,8 @@
       "id": "411",
       "regionSite": "4-161",
       "name": "Fiesta Fun Center, St. George, UT, USA",
-      "gamesTotal": 62,
-      "lastActivity": "2026-12-25",
+      "gamesTotal": 63,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1362,8 +1362,8 @@
       "id": "498",
       "regionSite": "20-18",
       "name": "Lasergame Beroun, Czech Republic",
-      "gamesTotal": 5267,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 5341,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1386,8 +1386,8 @@
       "id": "352",
       "regionSite": "21-109",
       "name": "Laserland Bautzen, Bautzen, DE",
-      "gamesTotal": 35847,
-      "lastActivity": "2026-12-26",
+      "gamesTotal": 35850,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1402,16 +1402,16 @@
       "id": "446",
       "regionSite": "21-125",
       "name": "Laserland Cottbus, DE",
-      "gamesTotal": 9478,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 9483,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
       "id": "308",
       "regionSite": "21-90",
       "name": "Laserland, Dresden, DE",
-      "gamesTotal": 59966,
-      "lastActivity": "2026-12-28",
+      "gamesTotal": 59988,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1482,8 +1482,8 @@
       "id": "311",
       "regionSite": "21-93",
       "name": "Lasertag Arena Magdeburg, Magdeburg, DE",
-      "gamesTotal": 5338,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 5347,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1506,8 +1506,8 @@
       "id": "483",
       "regionSite": "21-139",
       "name": "Lasertag Bonn City, Bonn, Germany",
-      "gamesTotal": 452,
-      "lastActivity": "2026-12-28",
+      "gamesTotal": 462,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1546,8 +1546,8 @@
       "id": "460",
       "regionSite": "21-132",
       "name": "Lasertag Evolution, Düsseldorf, Germany",
-      "gamesTotal": 3378,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 3386,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1562,8 +1562,8 @@
       "id": "493",
       "regionSite": "21-141",
       "name": "Lasertag Geiseltal, Braunsbedra, Germany",
-      "gamesTotal": 1935,
-      "lastActivity": "2026-12-28",
+      "gamesTotal": 1985,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1586,8 +1586,8 @@
       "id": "179",
       "regionSite": "21-35",
       "name": "Lasertag Landau, Landau, Germany",
-      "gamesTotal": 8233,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 8236,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1658,8 +1658,8 @@
       "id": "167",
       "regionSite": "21-28",
       "name": "Laserzone Essen1, Essen, DE",
-      "gamesTotal": 44552,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 44622,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1698,24 +1698,24 @@
       "id": "448",
       "regionSite": "21-127",
       "name": "Laserzone Hamburg, Germany",
-      "gamesTotal": 5202,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 5206,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
       "id": "212",
       "regionSite": "21-54",
       "name": "Laserzone Kiel, Kiel, DE",
-      "gamesTotal": 86877,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 86919,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
       "id": "436",
       "regionSite": "21-126",
       "name": "Laserzone Köln, Köln-Ossendorf, Germany",
-      "gamesTotal": 10099,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 10107,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1730,8 +1730,8 @@
       "id": "337",
       "regionSite": "21-101",
       "name": "Laserzone Monchengladbach, Monchengladbach, DE",
-      "gamesTotal": 41022,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 41046,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1746,16 +1746,16 @@
       "id": "227",
       "regionSite": "7-8",
       "name": "LaserZone, Huddersfield, UK",
-      "gamesTotal": 35238,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 35250,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
       "id": "164",
       "regionSite": "21-25",
       "name": "Laserzone, Wuerselen, DE",
-      "gamesTotal": 50330,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 50334,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1770,8 +1770,8 @@
       "id": "398",
       "regionSite": "1-89",
       "name": "Lazer Blaze Joondalup, WA, AU",
-      "gamesTotal": 11045,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 11080,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1802,24 +1802,24 @@
       "id": "174",
       "regionSite": "21-30",
       "name": "Legendary Lasertag, Giessen, DE",
-      "gamesTotal": 33255,
-      "lastActivity": "2026-12-28",
+      "gamesTotal": 33256,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
       "id": "517",
       "regionSite": "38-3",
       "name": "LOG Lot Of Games Fiumicino, Italy",
-      "gamesTotal": 243,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 244,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
       "id": "515",
       "regionSite": "38-2",
       "name": "LOG Lot Of Games Rescaldina, Italy",
-      "gamesTotal": 282,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 289,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1858,8 +1858,8 @@
       "id": "70",
       "regionSite": "4-19",
       "name": "Loveland Laser Tag Fun Center",
-      "gamesTotal": 97583,
-      "lastActivity": "2026-12-28",
+      "gamesTotal": 97643,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
