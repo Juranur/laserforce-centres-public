@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-30T06:42:54.783Z",
+  "lastUpdated": "2026-12-30T14:48:52.857Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 73,
+  "lastCheckedIndex": 356,
   "centres": [
     {
       "id": "159",
@@ -682,8 +682,8 @@
       "id": "348",
       "regionSite": "21-104",
       "name": "Fun Laser Tag GmbH, Solingen, DE",
-      "gamesTotal": 9080,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 9084,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -930,8 +930,8 @@
       "id": "87",
       "regionSite": "4-43",
       "name": "Invasion Laser Tag, San Marcos, CA, US",
-      "gamesTotal": 71129,
-      "lastActivity": "2026-12-28",
+      "gamesTotal": 71130,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -978,8 +978,8 @@
       "id": "471",
       "regionSite": "19-7",
       "name": "Keja Exploring AG, Wangen, CHE",
-      "gamesTotal": 592,
-      "lastActivity": "2026-12-19",
+      "gamesTotal": 595,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1074,8 +1074,8 @@
       "id": "177",
       "regionSite": "21-33",
       "name": "Laser Circus, Regensburg, DE",
-      "gamesTotal": 31105,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 31112,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1122,8 +1122,8 @@
       "id": "229",
       "regionSite": "21-66",
       "name": "Laser Heroes #3, Weserpark, DE",
-      "gamesTotal": 6820,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 6835,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1146,8 +1146,8 @@
       "id": "56",
       "regionSite": "4-2",
       "name": "Laser Mania, St George, UT, USA",
-      "gamesTotal": 44004,
-      "lastActivity": "2026-12-23",
+      "gamesTotal": 44047,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -1546,7 +1546,7 @@
       "id": "460",
       "regionSite": "21-132",
       "name": "Lasertag Evolution, Düsseldorf, Germany",
-      "gamesTotal": 3386,
+      "gamesTotal": 3394,
       "lastActivity": "2026-12-30",
       "status": "active"
     },
@@ -1730,7 +1730,7 @@
       "id": "337",
       "regionSite": "21-101",
       "name": "Laserzone Monchengladbach, Monchengladbach, DE",
-      "gamesTotal": 41046,
+      "gamesTotal": 41048,
       "lastActivity": "2026-12-30",
       "status": "active"
     },
@@ -1970,8 +1970,8 @@
       "id": "381",
       "regionSite": "20-10",
       "name": "Mercuria Laser Tag Liberec, Liberec, CZ",
-      "gamesTotal": 22148,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 22150,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -2154,8 +2154,8 @@
       "id": "306",
       "regionSite": "32-2",
       "name": "Park & Garden Co. Ltd, Bangkok, Thailand",
-      "gamesTotal": 10764,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 10798,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -2210,8 +2210,8 @@
       "id": "399",
       "regionSite": "32-3",
       "name": "Playsquare Central Eastville, Thailand",
-      "gamesTotal": 1301,
-      "lastActivity": "2026-12-28",
+      "gamesTotal": 1311,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -2298,8 +2298,8 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 480,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 504,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -2338,8 +2338,8 @@
       "id": "349",
       "regionSite": "20-7",
       "name": "Ricany Lasergame, Ricany, CZ",
-      "gamesTotal": 132192,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 132222,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
@@ -2554,8 +2554,8 @@
       "id": "357",
       "regionSite": "1-84",
       "name": "Strike Bowling Karrinyup, WA, Australia",
-      "gamesTotal": 158,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 160,
+      "lastActivity": "2026-12-30",
       "status": "active"
     },
     {
