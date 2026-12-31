@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-31T00:26:30.959Z",
+  "lastUpdated": "2026-12-31T06:44:16.451Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 275,
+  "lastCheckedIndex": 188,
   "centres": [
     {
       "id": "159",
@@ -650,8 +650,8 @@
       "id": "470",
       "regionSite": "21-130",
       "name": "Fun Area Allgäu, Scheidegg, Germany",
-      "gamesTotal": 1892,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 1901,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -746,8 +746,8 @@
       "id": "407",
       "regionSite": "21-117",
       "name": "Funnygolf Ettlingen, Ettlingen, DE",
-      "gamesTotal": 10762,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 10792,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -1034,8 +1034,8 @@
       "id": "130",
       "regionSite": "21-1",
       "name": "KNK eG, Mannheim, Germany",
-      "gamesTotal": 13350,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 13355,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -1426,8 +1426,8 @@
       "id": "343",
       "regionSite": "21-102",
       "name": "LASERPLEX - LaserTag Arena Leverkusen, DE",
-      "gamesTotal": 11917,
-      "lastActivity": "2026-12-24",
+      "gamesTotal": 11918,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -1514,8 +1514,8 @@
       "id": "263",
       "regionSite": "21-86",
       "name": "Lasertag Bonn, Bonn, DE",
-      "gamesTotal": 15380,
-      "lastActivity": "2026-12-16",
+      "gamesTotal": 15406,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -2298,8 +2298,8 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 504,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 532,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -2330,8 +2330,8 @@
       "id": "393",
       "regionSite": "20-13",
       "name": "Ricany Lasergame 2, Ricany, CZ",
-      "gamesTotal": 32118,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 32306,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -2426,8 +2426,8 @@
       "id": "222",
       "regionSite": "21-61",
       "name": "Sektor5 Entertainment GmbH, Mechernich Firmenich, DE",
-      "gamesTotal": 3398,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 3399,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -2498,8 +2498,8 @@
       "id": "335",
       "regionSite": "20-6",
       "name": "STAR DOMS, Domazlice, CZ",
-      "gamesTotal": 55674,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 55691,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -2586,8 +2586,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5409,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 5437,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -2634,8 +2634,8 @@
       "id": "406",
       "regionSite": "4-110",
       "name": "The City Forum, Clarksville, TN, USA",
-      "gamesTotal": 1600,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 1624,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -2770,8 +2770,8 @@
       "id": "363",
       "regionSite": "4-166",
       "name": "Urban Air Trampoline and Adventure Park, Oxford, MI, USA",
-      "gamesTotal": 60,
-      "lastActivity": "2026-06-07",
+      "gamesTotal": 68,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
@@ -2818,8 +2818,8 @@
       "id": "445",
       "regionSite": "4-192",
       "name": "Wunderland Salem, Salem OR, United States",
-      "gamesTotal": 901,
-      "lastActivity": "2026-12-28",
+      "gamesTotal": 907,
+      "lastActivity": "2026-12-31",
       "status": "active"
     },
     {
