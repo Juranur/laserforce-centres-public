@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2027-01-01T07:10:34.578Z",
+  "lastUpdated": "2027-01-01T20:32:16.905Z",
   "totalCentres": 450,
   "activeCentres": 359,
   "retiredCentres": 91,
   "centresWithData": 448,
-  "lastCheckedIndex": 300,
+  "lastCheckedIndex": 217,
   "centres": [
     {
       "id": "159",
       "regionSite": "21-22",
       "name": "3D Lasersports 2.0, Frechen, Gemany",
-      "gamesTotal": 35870,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 35875,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -26,8 +26,8 @@
       "id": "422",
       "regionSite": "21-120",
       "name": "Action Forest, Titisee-Neustadt, DE",
-      "gamesTotal": 1963,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 1964,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -578,8 +578,8 @@
       "id": "209",
       "regionSite": "21-51",
       "name": "First Lasertag, Kornwestheim, DE",
-      "gamesTotal": 26844,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 26846,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -906,8 +906,8 @@
       "id": "468",
       "regionSite": "4-206",
       "name": "Grand Station Entertainment, College Station, TX, United States",
-      "gamesTotal": 1385,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 1386,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -1090,8 +1090,8 @@
       "id": "402",
       "regionSite": "4-170",
       "name": "Laser Fun Zone, WA, USA",
-      "gamesTotal": 1786,
-      "lastActivity": "2026-12-22",
+      "gamesTotal": 1787,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -1194,8 +1194,8 @@
       "id": "215",
       "regionSite": "21-55",
       "name": "Laser Tag Delmenhorst, DE",
-      "gamesTotal": 39787,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 39935,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -1402,7 +1402,7 @@
       "id": "446",
       "regionSite": "21-125",
       "name": "Laserland Cottbus, DE",
-      "gamesTotal": 9761,
+      "gamesTotal": 9763,
       "lastActivity": "2027-01-01",
       "status": "active"
     },
@@ -1546,8 +1546,8 @@
       "id": "460",
       "regionSite": "21-132",
       "name": "Lasertag Evolution, Düsseldorf, Germany",
-      "gamesTotal": 3406,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 3417,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -1626,32 +1626,32 @@
       "id": "219",
       "regionSite": "21-60",
       "name": "Laserzone Bielefeld, Bielefeld, DE",
-      "gamesTotal": 63135,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 63143,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
       "id": "339",
       "regionSite": "21-103",
       "name": "Laserzone Duisburg, Duisburg, DE",
-      "gamesTotal": 25375,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 25384,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
       "id": "143",
       "regionSite": "21-11",
       "name": "Laserzone Dusseldorf, Dusseldorf, Germany",
-      "gamesTotal": 38649,
-      "lastActivity": "2026-12-28",
+      "gamesTotal": 38678,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
       "id": "243",
       "regionSite": "21-76",
       "name": "Laserzone Essen Ost GmbH",
-      "gamesTotal": 88140,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 88204,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -1674,32 +1674,32 @@
       "id": "139",
       "regionSite": "21-7",
       "name": "Laserzone Frankfurt, Frankfurt, Germany",
-      "gamesTotal": 49907,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 49942,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
       "id": "141",
       "regionSite": "21-9",
       "name": "Laserzone Freiburg/Denzlingen, DE",
-      "gamesTotal": 12702,
-      "lastActivity": "2026-12-27",
+      "gamesTotal": 12720,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
       "id": "246",
       "regionSite": "21-79",
       "name": "Laserzone Garching, Garching, DE",
-      "gamesTotal": 49003,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 49024,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
       "id": "448",
       "regionSite": "21-127",
       "name": "Laserzone Hamburg, Germany",
-      "gamesTotal": 5228,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 5238,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -1730,8 +1730,8 @@
       "id": "337",
       "regionSite": "21-101",
       "name": "Laserzone Monchengladbach, Monchengladbach, DE",
-      "gamesTotal": 41074,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 41092,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -2586,8 +2586,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5453,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 5483,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -2658,8 +2658,8 @@
       "id": "74",
       "regionSite": "4-23",
       "name": "The Fun Warehouse, Syracuse",
-      "gamesTotal": 85764,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 85775,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
@@ -2810,16 +2810,16 @@
       "id": "387",
       "regionSite": "21-112",
       "name": "World of Lasertag GmbH, Kaiserslautern, DE",
-      "gamesTotal": 499,
-      "lastActivity": "2026-12-21",
+      "gamesTotal": 500,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
       "id": "445",
       "regionSite": "4-192",
       "name": "Wunderland Salem, Salem OR, United States",
-      "gamesTotal": 907,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 908,
+      "lastActivity": "2027-01-01",
       "status": "active"
     },
     {
