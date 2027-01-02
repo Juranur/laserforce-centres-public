@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2027-01-01T20:32:16.905Z",
-  "totalCentres": 450,
-  "activeCentres": 359,
+  "lastUpdated": "2027-01-02T06:35:24.402Z",
+  "totalCentres": 451,
+  "activeCentres": 360,
   "retiredCentres": 91,
-  "centresWithData": 448,
-  "lastCheckedIndex": 217,
+  "centresWithData": 449,
+  "lastCheckedIndex": 142,
   "centres": [
     {
       "id": "159",
       "regionSite": "21-22",
       "name": "3D Lasersports 2.0, Frechen, Gemany",
-      "gamesTotal": 35875,
-      "lastActivity": "2027-01-01",
+      "gamesTotal": 35879,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -90,8 +90,8 @@
       "id": "138",
       "regionSite": "1-56",
       "name": "Airtime 360, Launceston, TAS, AU",
-      "gamesTotal": 397,
-      "lastActivity": "2026-12-18",
+      "gamesTotal": 399,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -746,8 +746,8 @@
       "id": "407",
       "regionSite": "21-117",
       "name": "Funnygolf Ettlingen, Ettlingen, DE",
-      "gamesTotal": 10792,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 10822,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -903,11 +903,19 @@
       "status": "active"
     },
     {
+      "id": "414",
+      "regionSite": "4-185",
+      "name": "GLO Mini Golf, USA",
+      "gamesTotal": 3,
+      "lastActivity": "2027-01-02",
+      "status": "active"
+    },
+    {
       "id": "468",
       "regionSite": "4-206",
       "name": "Grand Station Entertainment, College Station, TX, United States",
-      "gamesTotal": 1386,
-      "lastActivity": "2027-01-01",
+      "gamesTotal": 1485,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -922,8 +930,8 @@
       "id": "323",
       "regionSite": "4-137",
       "name": "Idle Hours South, PA, USA",
-      "gamesTotal": 593,
-      "lastActivity": "2026-07-11",
+      "gamesTotal": 594,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -1770,8 +1778,8 @@
       "id": "398",
       "regionSite": "1-89",
       "name": "Lazer Blaze Joondalup, WA, AU",
-      "gamesTotal": 11080,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 11114,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -1810,24 +1818,24 @@
       "id": "517",
       "regionSite": "38-3",
       "name": "LOG Lot Of Games Fiumicino, Italy",
-      "gamesTotal": 252,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 259,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
       "id": "515",
       "regionSite": "38-2",
       "name": "LOG Lot Of Games Rescaldina, Italy",
-      "gamesTotal": 309,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 313,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
       "id": "194",
       "regionSite": "21-43",
       "name": "Lola Lasertag GmbH, Hameln, DE",
-      "gamesTotal": 14105,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 14106,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -1858,8 +1866,8 @@
       "id": "70",
       "regionSite": "4-19",
       "name": "Loveland Laser Tag Fun Center",
-      "gamesTotal": 97684,
-      "lastActivity": "2027-01-01",
+      "gamesTotal": 97687,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -2002,8 +2010,8 @@
       "id": "426",
       "regionSite": "21-123",
       "name": "Mining Adventure World, Hamm, Germany",
-      "gamesTotal": 4497,
-      "lastActivity": "2026-12-30",
+      "gamesTotal": 4501,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -2074,8 +2082,8 @@
       "id": "310",
       "regionSite": "21-92",
       "name": "Nova Lasertag, Luneburg, DE",
-      "gamesTotal": 30219,
-      "lastActivity": "2026-12-29",
+      "gamesTotal": 30339,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -2146,16 +2154,16 @@
       "id": "361",
       "regionSite": "21-111",
       "name": "Paraplex Games GmbH, Zell Am Main, DE",
-      "gamesTotal": 29341,
-      "lastActivity": "2027-01-01",
+      "gamesTotal": 29348,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
       "id": "306",
       "regionSite": "32-2",
       "name": "Park & Garden Co. Ltd, Bangkok, Thailand",
-      "gamesTotal": 10805,
-      "lastActivity": "2027-01-01",
+      "gamesTotal": 10817,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -2298,8 +2306,8 @@
       "id": "510",
       "regionSite": "20-19",
       "name": "Respawn Lasergame, Ceske Budejovice, Czech Republic",
-      "gamesTotal": 807,
-      "lastActivity": "2027-01-01",
+      "gamesTotal": 817,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -2330,16 +2338,16 @@
       "id": "393",
       "regionSite": "20-13",
       "name": "Ricany Lasergame 2, Ricany, CZ",
-      "gamesTotal": 32306,
-      "lastActivity": "2026-12-31",
+      "gamesTotal": 32537,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
       "id": "349",
       "regionSite": "20-7",
       "name": "Ricany Lasergame, Ricany, CZ",
-      "gamesTotal": 132361,
-      "lastActivity": "2027-01-01",
+      "gamesTotal": 132616,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
@@ -2586,8 +2594,8 @@
       "id": "444",
       "regionSite": "15-4",
       "name": "Sunway Big Box, Johor, Malaysia",
-      "gamesTotal": 5483,
-      "lastActivity": "2027-01-01",
+      "gamesTotal": 5499,
+      "lastActivity": "2027-01-02",
       "status": "active"
     },
     {
